@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="lucia" Host="LU" Pid="3912" HostCore="32" HostMemory="067838935040">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="lucia" Host="LU" Pid="23904" HostCore="32" HostMemory="067838935040">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="lucia" Host="LU" Pid="2448" HostCore="32" HostMemory="067838935040">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="lucia" Host="LU" Pid="27668" HostCore="32" HostMemory="067838935040">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="lucia" Host="LU" Pid="8624" HostCore="32" HostMemory="067838935040">
+    </Process>
+</ProcessHandle>
