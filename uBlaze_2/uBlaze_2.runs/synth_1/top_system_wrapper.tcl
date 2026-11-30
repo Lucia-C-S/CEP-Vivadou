@@ -70,11 +70,7 @@ proc create_report { reportName command } {
   }
 }
 OPTRACE "synth_1" START { ROLLUP_AUTO }
-set_param checkpoint.writeSynthRtdsInDcp 1
 set_param chipscope.maxJobs 8
-set_param synth.incrementalSynthesisCache C:/Users/lucia/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-5600-LU/incrSyn
-set_msg_config -id {Synth 8-256} -limit 10000
-set_msg_config -id {Synth 8-638} -limit 10000
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7a100tcsg324-1
 
@@ -95,12 +91,20 @@ set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_vhdl -library xil_defaultlib {
-  C:/xup/class_srcs/VHDL/CE_generator_1kHz.vhd
-  C:/xup/class_srcs/VHDL/D_flip_flop.vhd
-  C:/xup/class_srcs/VHDL/decoder_8_bit.vhd
-  C:/xup/class_srcs/VHDL/dynamic_7_segment_display_controller_reg.vhd
-  C:/xup/class_srcs/VHDL/mux_256c_32b.vhd
-  C:/xup/class_srcs/VHDL/register_5_bits.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/CE_generator_1kHz.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/D_flip_flop.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/PS2_basic_fsm.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/kblck_fe_detector.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/sr_11_arriving_bits.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/c_4_arrived_bits.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/parity_check.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/pr_8_data_received.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/PS2_operating_unit.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/PS2_basic_interface.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/decoder_8_bit.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/dynamic_7_segment_display_controller_reg.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/mux_256c_32b.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/register_5_bits.vhd
   C:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/hdl/system_wrapper.vhd
   C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd
 }
@@ -189,14 +193,20 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc C:/xup/class_srcs/Constraints/buttons_Nexys_4_DDR.xdc
-set_property used_in_implementation false [get_files C:/xup/class_srcs/Constraints/buttons_Nexys_4_DDR.xdc]
+read_xdc C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/buttons_Nexys_4_DDR.xdc
+set_property used_in_implementation false [get_files C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/buttons_Nexys_4_DDR.xdc]
 
-read_xdc C:/xup/class_srcs/Constraints/Pmods_SWT_BTN.xdc
-set_property used_in_implementation false [get_files C:/xup/class_srcs/Constraints/Pmods_SWT_BTN.xdc]
+read_xdc C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/Pmods_SWT_BTN.xdc
+set_property used_in_implementation false [get_files C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/Pmods_SWT_BTN.xdc]
 
-read_xdc C:/xup/class_srcs/Constraints/seven_segment_display_Nexys_4_DDR.xdc
-set_property used_in_implementation false [get_files C:/xup/class_srcs/Constraints/seven_segment_display_Nexys_4_DDR.xdc]
+read_xdc C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/seven_segment_display_Nexys_4_DDR.xdc
+set_property used_in_implementation false [get_files C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/seven_segment_display_Nexys_4_DDR.xdc]
+
+read_xdc C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc
+set_property used_in_implementation false [get_files C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc]
+
+read_xdc C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_PS2.xdc
+set_property used_in_implementation false [get_files C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_PS2.xdc]
 
 read_xdc dont_touch.xdc
 set_property used_in_implementation false [get_files dont_touch.xdc]

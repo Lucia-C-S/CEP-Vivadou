@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2023.2 (win64) Build 4029153 Fri Oct 13 20:14:34 MDT 2023
-| Date             : Mon Nov 23 11:11:01 2026
+| Date             : Sat Nov 28 17:59:42 2026
 | Host             : LU running 64-bit major release  (build 9200)
 | Command          : report_power -file top_system_wrapper_power_routed.rpt -pb top_system_wrapper_power_summary_routed.pb -rpx top_system_wrapper_power_routed.rpx
 | Design           : top_system_wrapper
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 1.198        |
+| Total On-Chip Power (W)  | 1.200        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 1.087        |
+| Dynamic (W)              | 1.089        |
 | Device Static (W)        | 0.110        |
 | Effective TJA (C/W)      | 4.6          |
 | Max Ambient (C)          | 79.5         |
@@ -52,25 +52,25 @@ Table of Contents
 +--------------------------+-----------+----------+-----------+-----------------+
 | On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
 +--------------------------+-----------+----------+-----------+-----------------+
-| Clocks                   |     0.054 |       26 |       --- |             --- |
-| Slice Logic              |     0.018 |    26574 |       --- |             --- |
-|   LUT as Logic           |     0.015 |     8611 |     63400 |           13.58 |
+| Clocks                   |     0.055 |       26 |       --- |             --- |
+| Slice Logic              |     0.019 |    26637 |       --- |             --- |
+|   LUT as Logic           |     0.016 |     8630 |     63400 |           13.61 |
 |   LUT as Distributed RAM |     0.002 |     1046 |     19000 |            5.51 |
-|   Register               |     0.001 |    11247 |    126800 |            8.87 |
+|   Register               |     0.001 |    11287 |    126800 |            8.90 |
 |   CARRY4                 |    <0.001 |      212 |     15850 |            1.34 |
 |   LUT as Shift Register  |    <0.001 |      476 |     19000 |            2.51 |
 |   F7/F8 Muxes            |    <0.001 |      147 |     63400 |            0.23 |
 |   BUFG                   |    <0.001 |        1 |        32 |            3.13 |
-|   Others                 |    <0.001 |     1302 |       --- |             --- |
-| Signals                  |     0.031 |    19136 |       --- |             --- |
-| Block RAM                |     0.049 |       42 |       135 |           31.11 |
+|   Others                 |    <0.001 |     1305 |       --- |             --- |
+| Signals                  |     0.031 |    19209 |       --- |             --- |
+| Block RAM                |     0.050 |       42 |       135 |           31.11 |
 | MMCM                     |     0.177 |        2 |         6 |           33.33 |
 | PLL                      |     0.115 |        1 |         6 |           16.67 |
-| I/O                      |     0.528 |      111 |       210 |           52.86 |
+| I/O                      |     0.528 |      113 |       210 |           53.81 |
 | PHASER                   |     0.110 |       14 |       --- |             --- |
 | XADC                     |     0.004 |        1 |       --- |             --- |
 | Static Power             |     0.110 |          |           |                 |
-| Total                    |     1.198 |          |           |                 |
+| Total                    |     1.200 |          |           |                 |
 +--------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -80,7 +80,7 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |     0.205 |       0.186 |      0.019 |       NA    | Unspecified | NA         |
+| Vccint    |       1.000 |     0.207 |       0.188 |      0.019 |       NA    | Unspecified | NA         |
 | Vccaux    |       1.800 |     0.278 |       0.260 |      0.018 |       NA    | Unspecified | NA         |
 | Vcco33    |       3.300 |     0.004 |       0.000 |      0.004 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -171,12 +171,12 @@ Table of Contents
 +---------------------------------+-----------+
 | Name                            | Power (W) |
 +---------------------------------+-----------+
-| top_system_wrapper              |     1.087 |
-|   system_wrapper_inst           |     1.086 |
-|     system_i                    |     1.086 |
+| top_system_wrapper              |     1.089 |
+|   system_wrapper_inst           |     1.087 |
+|     system_i                    |     1.087 |
 |       axi_smc                   |     0.037 |
 |       clk_wiz_1                 |     0.066 |
-|       microblaze_0              |     0.050 |
+|       microblaze_0              |     0.051 |
 |       microblaze_0_local_memory |     0.022 |
 |       mig_7series_0             |     0.908 |
 +---------------------------------+-----------+

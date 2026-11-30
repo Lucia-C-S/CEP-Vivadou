@@ -63,7 +63,18 @@ entity top_system_wrapper is
         CE : out std_logic;
         CF : out std_logic;
         CG : out std_logic;
-        DP : out std_logic
+        DP : out std_logic;
+        
+        -- PS/2 keyboard
+        kbclk  : in std_logic;
+        kbdata : in std_logic
+        
+        --VGA
+--       VGA_hsync  :  out  std_logic;
+--      VGA_vsync  :  out  std_logic;
+--      VGA_B      :  out  std_logic_vector(3 downto 0);
+--      VGA_G      :  out  std_logic_vector(3 downto 0);
+--      VGA_R      :  out  std_logic_vector(3 downto 0)
     );
 end top_system_wrapper;
 
@@ -105,7 +116,7 @@ component system_wrapper
 
     component CE_generator_1kHz is
         Port (
-            clk_100MHz : in  STD_LOGIC;
+            clk : in  STD_LOGIC;
             reset      : in  STD_LOGIC;
             ce_1kHz    : out STD_LOGIC
         );
@@ -226,6 +237,35 @@ component system_wrapper
             q     : out STD_LOGIC_VECTOR(4 downto 0)
         );
     end component;
+    
+    
+    -----------------------------------------
+    -- PROJECT 4
+    -----------------------------------------
+    component top_VGA_interface_objects
+   port (
+      clk        :  in  std_logic;
+      CPU_RESETN :  in  std_logic;
+      SW         :  in  std_logic_vector(15 downto 0);
+      VGA_hsync  :  out  std_logic;
+      VGA_vsync  :  out  std_logic;
+      VGA_B      :  out  std_logic_vector(3 downto 0);
+      VGA_G      :  out  std_logic_vector(3 downto 0);
+      VGA_R      :  out  std_logic_vector(3 downto 0)
+   );
+   end component;
+   
+   component PS2_basic_interface is
+    port (
+        clk           : in  std_logic;
+        reset         : in  std_logic;
+        kbclk         : in  std_logic;
+        kbdata        : in  std_logic;
+        data : out std_logic_vector(7 downto 0);
+        parity_error  : out std_logic;
+        end_data      : out std_logic
+    );
+end component;
 
     --------------------------------------------------------------------
     -- INTERNAL SIGNALS
@@ -281,6 +321,21 @@ signal buttons_no_bounce    : std_logic_vector(4 downto 0);
     signal channel_15_input: std_logic_vector(31 downto 0);
 
 
+-- PS/2 keyboard interface
+signal ps2_data         : std_logic_vector(7 downto 0);
+signal ps2_parity_error : std_logic;
+signal ps2_end_data     : std_logic;
+signal ps2_peripheral_data : std_logic_vector(31 downto 0);
+
+--------------------------------------------------------------------
+-- PS/2 DATA HOLDING REGISTERS
+signal ps2_data_reg  : std_logic_vector(7 downto 0);
+signal ps2_ready_reg : std_logic;
+signal ps2_error_reg : std_logic;
+
+signal ps2_clear : std_logic;
+
+
 begin
       resetn <= not reset;
 system_wrapper_inst: system_wrapper
@@ -314,7 +369,7 @@ system_wrapper_inst: system_wrapper
    
        CE_generator_inst : CE_generator_1kHz
         port map (
-            clk_100MHz => sys_clock,
+            clk => sys_clock,
             reset      => resetn,
             ce_1kHz    => ce_1kHz
         );
@@ -402,7 +457,38 @@ port map (
         );
 
     channel_0_input <= x"000000" & "000" & buttons_no_bounce;
+    --p4
+    
+    process(sys_clock)
+begin
+    if rising_edge(sys_clock) then
+        if resetn = '1' then
+            ps2_data_reg  <= (others => '0');
+            ps2_ready_reg <= '0';
+            ps2_error_reg <= '0';
 
+        else
+            -- MicroBlaze clears the ready flag
+            if ps2_clear = '1' then
+                ps2_ready_reg <= '0';
+            end if;
+
+            -- Capture the PS/2 output when a byte arrives
+            if ps2_end_data = '1' then
+                ps2_data_reg  <= ps2_data;
+                ps2_ready_reg <= '1';
+                ps2_error_reg <= ps2_parity_error;
+            end if;
+        end if;
+    end if;
+end process;
+
+
+    ps2_peripheral_data <=
+    "0000000000000000000000" &
+    ps2_error_reg &
+    ps2_ready_reg &
+    ps2_data_reg;
     --------------------------------------------------------------------
     -- INPUT PERIPHERAL MULTIPLEXER
     --
@@ -412,30 +498,30 @@ port map (
     --------------------------------------------------------------------
 
     peripheral_mux_inst : mux_256c_32b
-        port map (
-            sel => peripheral_address(15 downto 8),
+    port map (
+        sel => peripheral_address(15 downto 8),
 
-            channel_0_input => register_mux_out,
+        channel_0_input => register_mux_out,
+        channel_1_input => ps2_peripheral_data, --P4
 
-            channel_1_input => x"00000000",
-            channel_2_input => x"00000000",
-            channel_3_input => x"00000000",
-            channel_4_input => x"00000000",
-            channel_5_input => x"00000000",
-            channel_6_input => x"00000000",
-            channel_7_input => x"00000000",
-            channel_8_input => x"00000000",
-            channel_9_input => x"00000000",
-            channel_10_input => x"00000000",
-            channel_11_input => x"00000000",
-            channel_12_input => x"00000000",
-            channel_13_input => x"00000000",
+        channel_2_input => x"00000000",
+        channel_3_input => x"00000000",
+        channel_4_input => x"00000000",
+        channel_5_input => x"00000000",
+        channel_6_input => x"00000000",
+        channel_7_input => x"00000000",
+        channel_8_input => x"00000000",
+        channel_9_input => x"00000000",
+        channel_10_input => x"00000000",
+        channel_11_input => x"00000000",
+        channel_12_input => x"00000000",
+        channel_13_input => x"00000000",
 
-            channel_14_input => channel_14_input,
-            channel_15_input => channel_15_input,
+        channel_14_input => channel_14_input,
+        channel_15_input => channel_15_input,
 
-            mux_out => peripheral_mux_out
-        );
+        mux_out => peripheral_mux_out
+    );
         
                     channel_14_input <= x"0000000" & PMOD_SWT;
             channel_15_input <= x"0000000" & PMOD_BTN;
@@ -613,5 +699,32 @@ begin
         end if;
     end if;
 end process;
+
+-----------------------------------------------------------
+    -- PROJECT 4
+    ------------------------------------------
+--    top_VGA_interface_objects_inst: top_VGA_interface_objects
+--   port map (
+--      clk               => sys_clock,             
+--      CPU_RESETN        => resetn,      
+--      SW(15 downto 0)   => SW(15 downto 0), 
+--      VGA_hsync         => VGA_hsync,       
+--      VGA_vsync         => VGA_vsync,       
+--      VGA_B(3 downto 0) => VGA_B(3 downto 0),
+--      VGA_G(3 downto 0) => VGA_G(3 downto 0),
+--      VGA_R(3 downto 0) => VGA_R(3 downto 0)
+--   );
+
+-- PS/2 KEYBOARD INTERFACE
+PS2_keyboard_inst : entity work.PS2_basic_interface
+    port map (
+        clk          => sys_clock,
+        reset        => resetn,
+        kbclk        => kbclk,
+        kbdata       => kbdata,
+        data         => ps2_data,
+        parity_error => ps2_parity_error,
+        end_data     => ps2_end_data
+    );
 
 end Behavioral;

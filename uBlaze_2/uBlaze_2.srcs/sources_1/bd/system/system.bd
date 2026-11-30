@@ -1629,9 +1629,9 @@
     },
     "elf_association": {
       "file": {
-        "name": "..\\..\\..\\..\\Sw\\gpio_test\\build\\gpio_test.elf",
+        "name": "..\\..\\..\\sim_1\\imports\\build\\gpio_test.elf",
         "type": "ELF",
-        "checksum": "2788346039",
+        "checksum": "3133119798",
         "IsVisible": "1",
         "ScopedToRef": "system",
         "ScopedToCell": [
