@@ -70,7 +70,10 @@ proc create_report { reportName command } {
   }
 }
 OPTRACE "synth_1" START { ROLLUP_AUTO }
-set_param chipscope.maxJobs 8
+set_param checkpoint.writeSynthRtdsInDcp 1
+set_param synth.incrementalSynthesisCache C:/Users/lucia/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-24468-LU/incrSyn
+set_msg_config -id {Synth 8-256} -limit 10000
+set_msg_config -id {Synth 8-638} -limit 10000
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7a100tcsg324-1
 
@@ -92,6 +95,7 @@ OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_vhdl -library xil_defaultlib {
   C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/CE_generator_1kHz.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/imports/lesson1/CE_generator_25MHz.vhd
   C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/D_flip_flop.vhd
   C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/PS2_basic_fsm.vhd
   C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/kblck_fe_detector.vhd
@@ -101,11 +105,26 @@ read_vhdl -library xil_defaultlib {
   C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/pr_8_data_received.vhd
   C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/PS2_operating_unit.vhd
   C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/PS2_basic_interface.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/blank_generator.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/colour_multiplexer.vhd
   C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/decoder_8_bit.vhd
   C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/dynamic_7_segment_display_controller_reg.vhd
+  C:/xup/class_srcs/VHDL/edge_detector.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/horizontal_ctr.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/hsync_generator.vhd
   C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/mux_256c_32b.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_1.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_2.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_3.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_generator.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd
   C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/register_5_bits.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/rgb_generator_Nexys_4_DDR.vhd
   C:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/hdl/system_wrapper.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/top_VGA_interface_objects.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/vertical_ctr.vhd
+  C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/vsync_generator.vhd
   C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd
 }
 add_files C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/bd/system/system.bd
@@ -198,9 +217,6 @@ set_property used_in_implementation false [get_files C:/xup/uBlaze_2/uBlaze_2.sr
 
 read_xdc C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/Pmods_SWT_BTN.xdc
 set_property used_in_implementation false [get_files C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/Pmods_SWT_BTN.xdc]
-
-read_xdc C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/seven_segment_display_Nexys_4_DDR.xdc
-set_property used_in_implementation false [get_files C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/seven_segment_display_Nexys_4_DDR.xdc]
 
 read_xdc C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc
 set_property used_in_implementation false [get_files C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc]

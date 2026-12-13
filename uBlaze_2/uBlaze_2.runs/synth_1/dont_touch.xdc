@@ -5,8 +5,6 @@
 
 # XDC: imports/xup/class_srcs/Constraints/Pmods_SWT_BTN.xdc
 
-# XDC: imports/xup/class_srcs/Constraints/seven_segment_display_Nexys_4_DDR.xdc
-
 # XDC: imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc
 
 # XDC: imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_PS2.xdc

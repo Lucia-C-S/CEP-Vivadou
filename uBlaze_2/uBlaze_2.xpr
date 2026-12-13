@@ -161,6 +161,14 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/imports/lesson1/CE_generator_25MHz.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/imports/lesson1/CE_generator_25MHz.vhd"/>
+          <Attr Name="ImportTime" Val="1792065825"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <File Path="$PSRCDIR/sources_1/imports/xup/class_srcs/VHDL/D_flip_flop.vhd">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../class_srcs/VHDL/D_flip_flop.vhd"/>
@@ -233,6 +241,30 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd"/>
+          <Attr Name="ImportTime" Val="1791917391"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/blank_generator.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/blank_generator.vhd"/>
+          <Attr Name="ImportTime" Val="1792065825"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/colour_multiplexer.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/colour_multiplexer.vhd"/>
+          <Attr Name="ImportTime" Val="1792399538"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <File Path="$PSRCDIR/sources_1/imports/xup/class_srcs/VHDL/decoder_8_bit.vhd">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../class_srcs/VHDL/decoder_8_bit.vhd"/>
@@ -249,10 +281,72 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
+      <File Path="$PPRDIR/../class_srcs/VHDL/edge_detector.vhd">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/horizontal_ctr.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/horizontal_ctr.vhd"/>
+          <Attr Name="ImportTime" Val="1791102721"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/hsync_generator.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/hsync_generator.vhd"/>
+          <Attr Name="ImportTime" Val="1792065825"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <File Path="$PSRCDIR/sources_1/imports/xup/class_srcs/VHDL/mux_256c_32b.vhd">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../class_srcs/VHDL/mux_256c_32b.vhd"/>
           <Attr Name="ImportTime" Val="1793781781"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_1.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_1.vhd"/>
+          <Attr Name="ImportTime" Val="1792398302"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_2.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_2.vhd"/>
+          <Attr Name="ImportTime" Val="1792398361"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_3.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_3.vhd"/>
+          <Attr Name="ImportTime" Val="1792068446"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_generator.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_generator.vhd"/>
+          <Attr Name="ImportTime" Val="1792398564"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd"/>
+          <Attr Name="ImportTime" Val="1792398631"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
@@ -265,8 +359,40 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/rgb_generator_Nexys_4_DDR.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/rgb_generator_Nexys_4_DDR.vhd"/>
+          <Attr Name="ImportTime" Val="1792065825"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <File Path="$PGENDIR/sources_1/bd/system/hdl/system_wrapper.vhd">
         <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/top_VGA_interface_objects.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/top_VGA_interface_objects.vhd"/>
+          <Attr Name="ImportTime" Val="1792399290"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/vertical_ctr.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/vertical_ctr.vhd"/>
+          <Attr Name="ImportTime" Val="1791102721"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/vsync_generator.vhd">
+        <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/vsync_generator.vhd"/>
+          <Attr Name="ImportTime" Val="1792065825"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
@@ -277,49 +403,8 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/imports/lesson1/CE_generator_25MHz.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/imports/lesson1/CE_generator_25MHz.vhd"/>
-          <Attr Name="ImportTime" Val="1792065825"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd"/>
-          <Attr Name="ImportTime" Val="1791917391"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/blank_generator.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/blank_generator.vhd"/>
-          <Attr Name="ImportTime" Val="1792065825"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/colour_multiplexer.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/colour_multiplexer.vhd"/>
-          <Attr Name="ImportTime" Val="1792399538"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
       <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/imports/lesson1/edge_detector_initialized_high.vhd">
         <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/imports/lesson1/edge_detector_initialized_high.vhd"/>
           <Attr Name="ImportTime" Val="1792065825"/>
@@ -327,119 +412,8 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/horizontal_ctr.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/horizontal_ctr.vhd"/>
-          <Attr Name="ImportTime" Val="1791102721"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/hsync_generator.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/hsync_generator.vhd"/>
-          <Attr Name="ImportTime" Val="1792065825"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_1.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_1.vhd"/>
-          <Attr Name="ImportTime" Val="1792398302"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_2.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_2.vhd"/>
-          <Attr Name="ImportTime" Val="1792398361"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_3.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_3.vhd"/>
-          <Attr Name="ImportTime" Val="1792068446"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_generator.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_generator.vhd"/>
-          <Attr Name="ImportTime" Val="1792398564"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd"/>
-          <Attr Name="ImportTime" Val="1792398631"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/rgb_generator_Nexys_4_DDR.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/rgb_generator_Nexys_4_DDR.vhd"/>
-          <Attr Name="ImportTime" Val="1792065825"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/top_VGA_interface_objects.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/top_VGA_interface_objects.vhd"/>
-          <Attr Name="ImportTime" Val="1792399290"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/vertical_ctr.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/vertical_ctr.vhd"/>
-          <Attr Name="ImportTime" Val="1791102721"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/vsync_generator.vhd">
-        <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/vsync_generator.vhd"/>
-          <Attr Name="ImportTime" Val="1792065825"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
       <File Path="$PSRCDIR/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/register_10_bits.vhd">
         <FileInfo>
-          <Attr Name="UserDisabled" Val="1"/>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/register_10_bits.vhd"/>
           <Attr Name="ImportTime" Val="1792065825"/>
@@ -474,14 +448,6 @@
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../class_srcs/Constraints/Pmods_SWT_BTN.xdc"/>
           <Attr Name="ImportTime" Val="1793781781"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/constrs_1/imports/xup/class_srcs/Constraints/seven_segment_display_Nexys_4_DDR.xdc">
-        <FileInfo>
-          <Attr Name="ImportPath" Val="$PPRDIR/../class_srcs/Constraints/seven_segment_display_Nexys_4_DDR.xdc"/>
-          <Attr Name="ImportTime" Val="1795346449"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
         </FileInfo>

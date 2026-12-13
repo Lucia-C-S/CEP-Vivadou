@@ -15,10 +15,12 @@ ECHO est  desactivado.
 
 Sourcing tcl script 'C:/Users/lucia/AppData/Roaming/Xilinx/Vivado/Vivado_init.tcl'
 source top_system_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 524.750 ; gain = 222.297
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/xup/class_srcs/Peripheral_Selection_IP/periph_sel_ip_ver_2/periph_sel_ip'.
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Programas/Vivadou/Vivado/2023.2/data/ip'.
 INFO: [Project 1-4468] Skipped adding '..\..\..\sim_1\imports\build\gpio_test.elf' file in synth run script
+add_files: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 601.297 ; gain = 72.613
 Command: read_checkpoint -auto_incremental -incremental C:/xup/uBlaze_2/uBlaze_2.srcs/utils_1/imports/synth_1/system_wrapper.dcp
 INFO: [Vivado 12-5825] Read reference checkpoint from C:/xup/uBlaze_2/uBlaze_2.srcs/utils_1/imports/synth_1/system_wrapper.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
@@ -31,29 +33,29 @@ INFO: [Designutils 20-5440] No compile time benefit to using incremental synthes
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 25160
+INFO: [Synth 8-7075] Helper process launched with PID 10116
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1451.422 ; gain = 438.715
+Starting RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1452.426 ; gain = 440.516
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-638] synthesizing module 'top_system_wrapper' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:81]
-INFO: [Synth 8-3491] module 'system_wrapper' declared at 'C:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/hdl/system_wrapper.vhd:15' bound to instance 'system_wrapper_inst' of component 'system_wrapper' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:341]
+INFO: [Synth 8-3491] module 'system_wrapper' declared at 'C:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/hdl/system_wrapper.vhd:15' bound to instance 'system_wrapper_inst' of component 'system_wrapper' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:391]
 INFO: [Synth 8-638] synthesizing module 'system_wrapper' [C:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/hdl/system_wrapper.vhd:45]
 INFO: [Synth 8-3491] module 'system' declared at 'c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:1837' bound to instance 'system_i' of component 'system' [C:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/hdl/system_wrapper.vhd:76]
 INFO: [Synth 8-638] synthesizing module 'system' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:1871]
-INFO: [Synth 8-3491] module 'system_axi_gpio_0_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_axi_gpio_0_0_stub.vhdl:6' bound to instance 'axi_gpio_0' of component 'system_axi_gpio_0_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2621]
-INFO: [Synth 8-638] synthesizing module 'system_axi_gpio_0_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_axi_gpio_0_0_stub.vhdl:32]
-INFO: [Synth 8-3491] module 'system_axi_gpio_1_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_axi_gpio_1_0_stub.vhdl:6' bound to instance 'axi_gpio_1' of component 'system_axi_gpio_1_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2644]
-INFO: [Synth 8-638] synthesizing module 'system_axi_gpio_1_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_axi_gpio_1_0_stub.vhdl:32]
-INFO: [Synth 8-3491] module 'system_axi_smc_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_axi_smc_0_stub.vhdl:6' bound to instance 'axi_smc' of component 'system_axi_smc_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2667]
-INFO: [Synth 8-638] synthesizing module 'system_axi_smc_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_axi_smc_0_stub.vhdl:96]
-INFO: [Synth 8-3491] module 'system_axi_uartlite_0_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_axi_uartlite_0_0_stub.vhdl:6' bound to instance 'axi_uartlite_0' of component 'system_axi_uartlite_0_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2754]
-INFO: [Synth 8-638] synthesizing module 'system_axi_uartlite_0_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_axi_uartlite_0_0_stub.vhdl:34]
-INFO: [Synth 8-3491] module 'system_clk_wiz_1_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_clk_wiz_1_0_stub.vhdl:6' bound to instance 'clk_wiz_1' of component 'system_clk_wiz_1_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2779]
-INFO: [Synth 8-638] synthesizing module 'system_clk_wiz_1_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_clk_wiz_1_0_stub.vhdl:17]
-INFO: [Synth 8-3491] module 'system_mdm_1_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_mdm_1_0_stub.vhdl:6' bound to instance 'mdm_1' of component 'system_mdm_1_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2787]
-INFO: [Synth 8-638] synthesizing module 'system_mdm_1_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_mdm_1_0_stub.vhdl:22]
-INFO: [Synth 8-3491] module 'system_microblaze_0_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_microblaze_0_0_stub.vhdl:6' bound to instance 'microblaze_0' of component 'system_microblaze_0_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2800]
-INFO: [Synth 8-638] synthesizing module 'system_microblaze_0_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_microblaze_0_0_stub.vhdl:138]
+INFO: [Synth 8-3491] module 'system_axi_gpio_0_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_axi_gpio_0_0_stub.vhdl:6' bound to instance 'axi_gpio_0' of component 'system_axi_gpio_0_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2621]
+INFO: [Synth 8-638] synthesizing module 'system_axi_gpio_0_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_axi_gpio_0_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'system_axi_gpio_1_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_axi_gpio_1_0_stub.vhdl:6' bound to instance 'axi_gpio_1' of component 'system_axi_gpio_1_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2644]
+INFO: [Synth 8-638] synthesizing module 'system_axi_gpio_1_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_axi_gpio_1_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'system_axi_smc_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_axi_smc_0_stub.vhdl:6' bound to instance 'axi_smc' of component 'system_axi_smc_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2667]
+INFO: [Synth 8-638] synthesizing module 'system_axi_smc_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_axi_smc_0_stub.vhdl:96]
+INFO: [Synth 8-3491] module 'system_axi_uartlite_0_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_axi_uartlite_0_0_stub.vhdl:6' bound to instance 'axi_uartlite_0' of component 'system_axi_uartlite_0_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2754]
+INFO: [Synth 8-638] synthesizing module 'system_axi_uartlite_0_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_axi_uartlite_0_0_stub.vhdl:34]
+INFO: [Synth 8-3491] module 'system_clk_wiz_1_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_clk_wiz_1_0_stub.vhdl:6' bound to instance 'clk_wiz_1' of component 'system_clk_wiz_1_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2779]
+INFO: [Synth 8-638] synthesizing module 'system_clk_wiz_1_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_clk_wiz_1_0_stub.vhdl:17]
+INFO: [Synth 8-3491] module 'system_mdm_1_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_mdm_1_0_stub.vhdl:6' bound to instance 'mdm_1' of component 'system_mdm_1_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2787]
+INFO: [Synth 8-638] synthesizing module 'system_mdm_1_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_mdm_1_0_stub.vhdl:22]
+INFO: [Synth 8-3491] module 'system_microblaze_0_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_microblaze_0_0_stub.vhdl:6' bound to instance 'microblaze_0' of component 'system_microblaze_0_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2800]
+INFO: [Synth 8-638] synthesizing module 'system_microblaze_0_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_microblaze_0_0_stub.vhdl:138]
 INFO: [Synth 8-638] synthesizing module 'system_microblaze_0_axi_periph_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:1204]
 INFO: [Synth 8-638] synthesizing module 'm00_couplers_imp_1RZ0IW6' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:58]
 INFO: [Synth 8-256] done synthesizing module 'm00_couplers_imp_1RZ0IW6' (0#1) [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:58]
@@ -65,20 +67,20 @@ INFO: [Synth 8-638] synthesizing module 'm03_couplers_imp_1LIFQL0' [c:/xup/uBlaz
 INFO: [Synth 8-256] done synthesizing module 'm03_couplers_imp_1LIFQL0' (0#1) [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:365]
 INFO: [Synth 8-638] synthesizing module 's00_couplers_imp_1LZPV07' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:1034]
 INFO: [Synth 8-256] done synthesizing module 's00_couplers_imp_1LZPV07' (0#1) [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:1034]
-INFO: [Synth 8-3491] module 'system_xbar_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_xbar_0_stub.vhdl:6' bound to instance 'xbar' of component 'system_xbar_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:1736]
-INFO: [Synth 8-638] synthesizing module 'system_xbar_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_xbar_0_stub.vhdl:52]
+INFO: [Synth 8-3491] module 'system_xbar_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_xbar_0_stub.vhdl:6' bound to instance 'xbar' of component 'system_xbar_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:1736]
+INFO: [Synth 8-638] synthesizing module 'system_xbar_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_xbar_0_stub.vhdl:52]
 INFO: [Synth 8-256] done synthesizing module 'system_microblaze_0_axi_periph_0' (0#1) [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:1204]
 INFO: [Synth 8-638] synthesizing module 'microblaze_0_local_memory_imp_OGE0N8' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:455]
-INFO: [Synth 8-3491] module 'system_dlmb_bram_if_cntlr_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_dlmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'dlmb_bram_if_cntlr' of component 'system_dlmb_bram_if_cntlr_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:669]
-INFO: [Synth 8-638] synthesizing module 'system_dlmb_bram_if_cntlr_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_dlmb_bram_if_cntlr_0_stub.vhdl:32]
-INFO: [Synth 8-3491] module 'system_dlmb_v10_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_dlmb_v10_0_stub.vhdl:6' bound to instance 'dlmb_v10' of component 'system_dlmb_v10_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:723]
-INFO: [Synth 8-638] synthesizing module 'system_dlmb_v10_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_dlmb_v10_0_stub.vhdl:37]
-INFO: [Synth 8-3491] module 'system_ilmb_bram_if_cntlr_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_ilmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'ilmb_bram_if_cntlr' of component 'system_ilmb_bram_if_cntlr_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:751]
-INFO: [Synth 8-638] synthesizing module 'system_ilmb_bram_if_cntlr_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_ilmb_bram_if_cntlr_0_stub.vhdl:32]
-INFO: [Synth 8-3491] module 'system_ilmb_v10_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_ilmb_v10_0_stub.vhdl:6' bound to instance 'ilmb_v10' of component 'system_ilmb_v10_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:805]
-INFO: [Synth 8-638] synthesizing module 'system_ilmb_v10_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_ilmb_v10_0_stub.vhdl:37]
-INFO: [Synth 8-3491] module 'system_lmb_bram_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_lmb_bram_0_stub.vhdl:6' bound to instance 'lmb_bram' of component 'system_lmb_bram_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:833]
-INFO: [Synth 8-638] synthesizing module 'system_lmb_bram_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_lmb_bram_0_stub.vhdl:28]
+INFO: [Synth 8-3491] module 'system_dlmb_bram_if_cntlr_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_dlmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'dlmb_bram_if_cntlr' of component 'system_dlmb_bram_if_cntlr_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:669]
+INFO: [Synth 8-638] synthesizing module 'system_dlmb_bram_if_cntlr_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_dlmb_bram_if_cntlr_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'system_dlmb_v10_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_dlmb_v10_0_stub.vhdl:6' bound to instance 'dlmb_v10' of component 'system_dlmb_v10_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:723]
+INFO: [Synth 8-638] synthesizing module 'system_dlmb_v10_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_dlmb_v10_0_stub.vhdl:37]
+INFO: [Synth 8-3491] module 'system_ilmb_bram_if_cntlr_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_ilmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'ilmb_bram_if_cntlr' of component 'system_ilmb_bram_if_cntlr_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:751]
+INFO: [Synth 8-638] synthesizing module 'system_ilmb_bram_if_cntlr_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_ilmb_bram_if_cntlr_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'system_ilmb_v10_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_ilmb_v10_0_stub.vhdl:6' bound to instance 'ilmb_v10' of component 'system_ilmb_v10_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:805]
+INFO: [Synth 8-638] synthesizing module 'system_ilmb_v10_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_ilmb_v10_0_stub.vhdl:37]
+INFO: [Synth 8-3491] module 'system_lmb_bram_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_lmb_bram_0_stub.vhdl:6' bound to instance 'lmb_bram' of component 'system_lmb_bram_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:833]
+INFO: [Synth 8-638] synthesizing module 'system_lmb_bram_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_lmb_bram_0_stub.vhdl:28]
 INFO: [Synth 8-256] done synthesizing module 'microblaze_0_local_memory_imp_OGE0N8' (0#1) [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:455]
 WARNING: [Synth 8-5640] Port 'ui_addn_clk_1' is missing in component declaration [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2119]
 WARNING: [Synth 8-5640] Port 'ui_addn_clk_2' is missing in component declaration [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2119]
@@ -87,38 +89,33 @@ WARNING: [Synth 8-5640] Port 'ui_addn_clk_4' is missing in component declaration
 WARNING: [Synth 8-5640] Port 'app_sr_active' is missing in component declaration [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2119]
 WARNING: [Synth 8-5640] Port 'app_ref_ack' is missing in component declaration [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2119]
 WARNING: [Synth 8-5640] Port 'app_zq_ack' is missing in component declaration [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:2119]
-INFO: [Synth 8-3491] module 'system_mig_7series_0_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_mig_7series_0_0_stub.vhdl:6' bound to instance 'mig_7series_0' of component 'system_mig_7series_0_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:3057]
-INFO: [Synth 8-638] synthesizing module 'system_mig_7series_0_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_mig_7series_0_0_stub.vhdl:78]
-INFO: [Synth 8-3491] module 'system_periph_sel_ip_0_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_periph_sel_ip_0_0_stub.vhdl:6' bound to instance 'periph_sel_ip' of component 'system_periph_sel_ip_0_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:3119]
-INFO: [Synth 8-638] synthesizing module 'system_periph_sel_ip_0_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_periph_sel_ip_0_0_stub.vhdl:38]
-INFO: [Synth 8-3491] module 'system_reset_inv_0_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_reset_inv_0_0_stub.vhdl:6' bound to instance 'reset_inv_0' of component 'system_reset_inv_0_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:3148]
-INFO: [Synth 8-638] synthesizing module 'system_reset_inv_0_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_reset_inv_0_0_stub.vhdl:14]
-INFO: [Synth 8-3491] module 'system_rst_clk_wiz_1_100M_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_rst_clk_wiz_1_100M_0_stub.vhdl:6' bound to instance 'rst_clk_wiz_1_100M' of component 'system_rst_clk_wiz_1_100M_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:3153]
-INFO: [Synth 8-638] synthesizing module 'system_rst_clk_wiz_1_100M_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_rst_clk_wiz_1_100M_0_stub.vhdl:22]
-INFO: [Synth 8-3491] module 'system_rst_mig_7series_0_81M_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_rst_mig_7series_0_81M_0_stub.vhdl:6' bound to instance 'rst_mig_7series_0_81M' of component 'system_rst_mig_7series_0_81M_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:3166]
-INFO: [Synth 8-638] synthesizing module 'system_rst_mig_7series_0_81M_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-32508-LU/realtime/system_rst_mig_7series_0_81M_0_stub.vhdl:22]
+INFO: [Synth 8-3491] module 'system_mig_7series_0_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_mig_7series_0_0_stub.vhdl:6' bound to instance 'mig_7series_0' of component 'system_mig_7series_0_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:3057]
+INFO: [Synth 8-638] synthesizing module 'system_mig_7series_0_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_mig_7series_0_0_stub.vhdl:78]
+INFO: [Synth 8-3491] module 'system_periph_sel_ip_0_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_periph_sel_ip_0_0_stub.vhdl:6' bound to instance 'periph_sel_ip' of component 'system_periph_sel_ip_0_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:3119]
+INFO: [Synth 8-638] synthesizing module 'system_periph_sel_ip_0_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_periph_sel_ip_0_0_stub.vhdl:38]
+INFO: [Synth 8-3491] module 'system_reset_inv_0_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_reset_inv_0_0_stub.vhdl:6' bound to instance 'reset_inv_0' of component 'system_reset_inv_0_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:3148]
+INFO: [Synth 8-638] synthesizing module 'system_reset_inv_0_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_reset_inv_0_0_stub.vhdl:14]
+INFO: [Synth 8-3491] module 'system_rst_clk_wiz_1_100M_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_rst_clk_wiz_1_100M_0_stub.vhdl:6' bound to instance 'rst_clk_wiz_1_100M' of component 'system_rst_clk_wiz_1_100M_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:3153]
+INFO: [Synth 8-638] synthesizing module 'system_rst_clk_wiz_1_100M_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_rst_clk_wiz_1_100M_0_stub.vhdl:22]
+INFO: [Synth 8-3491] module 'system_rst_mig_7series_0_81M_0' declared at 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_rst_mig_7series_0_81M_0_stub.vhdl:6' bound to instance 'rst_mig_7series_0_81M' of component 'system_rst_mig_7series_0_81M_0' [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:3166]
+INFO: [Synth 8-638] synthesizing module 'system_rst_mig_7series_0_81M_0' [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/.Xil/Vivado-12016-LU/realtime/system_rst_mig_7series_0_81M_0_stub.vhdl:22]
 INFO: [Synth 8-256] done synthesizing module 'system' (0#1) [c:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/synth/system.vhd:1871]
 INFO: [Synth 8-256] done synthesizing module 'system_wrapper' (0#1) [C:/xup/uBlaze_2/uBlaze_2.gen/sources_1/bd/system/hdl/system_wrapper.vhd:45]
-INFO: [Synth 8-3491] module 'CE_generator_1kHz' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/CE_generator_1kHz.vhd:11' bound to instance 'CE_generator_inst' of component 'CE_generator_1kHz' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:370]
-INFO: [Synth 8-638] synthesizing module 'CE_generator_1kHz' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/CE_generator_1kHz.vhd:18]
-INFO: [Synth 8-256] done synthesizing module 'CE_generator_1kHz' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/CE_generator_1kHz.vhd:18]
-INFO: [Synth 8-3491] module 'decoder_8_bit' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/decoder_8_bit.vhd:25' bound to instance 'register_decoder_inst' of component 'decoder_8_bit' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:382]
+INFO: [Synth 8-3491] module 'decoder_8_bit' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/decoder_8_bit.vhd:25' bound to instance 'register_decoder_inst' of component 'decoder_8_bit' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:425]
 INFO: [Synth 8-638] synthesizing module 'decoder_8_bit' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/decoder_8_bit.vhd:46]
 INFO: [Synth 8-256] done synthesizing module 'decoder_8_bit' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/decoder_8_bit.vhd:46]
-INFO: [Synth 8-3491] module 'decoder_8_bit' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/decoder_8_bit.vhd:25' bound to instance 'peripheral_decoder_inst' of component 'decoder_8_bit' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:407]
-INFO: [Synth 8-3491] module 'mux_256c_32b' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/mux_256c_32b.vhd:12' bound to instance 'register_mux_inst' of component 'mux_256c_32b' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:434]
-INFO: [Synth 8-638] synthesizing module 'mux_256c_32b' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/mux_256c_32b.vhd:36]
-INFO: [Synth 8-256] done synthesizing module 'mux_256c_32b' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/mux_256c_32b.vhd:36]
-INFO: [Synth 8-3491] module 'mux_256c_32b' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/mux_256c_32b.vhd:12' bound to instance 'peripheral_mux_inst' of component 'mux_256c_32b' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:500]
-INFO: [Synth 8-3491] module 'register_5_bits' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/register_5_bits.vhd:7' bound to instance 'buttons_debounce_inst' of component 'register_5_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:568]
+INFO: [Synth 8-3491] module 'CE_generator_1kHz' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/CE_generator_1kHz.vhd:11' bound to instance 'Inst_CE_generator_1kHz' of component 'CE_generator_1kHz' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:442]
+INFO: [Synth 8-638] synthesizing module 'CE_generator_1kHz' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/CE_generator_1kHz.vhd:18]
+INFO: [Synth 8-256] done synthesizing module 'CE_generator_1kHz' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/CE_generator_1kHz.vhd:18]
+INFO: [Synth 8-3491] module 'register_5_bits' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/register_5_bits.vhd:7' bound to instance 'register_5_bits_inst' of component 'register_5_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:449]
 INFO: [Synth 8-638] synthesizing module 'register_5_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/register_5_bits.vhd:16]
 INFO: [Synth 8-256] done synthesizing module 'register_5_bits' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/register_5_bits.vhd:16]
 	Parameter initial_state bound to: 1'b0 
-INFO: [Synth 8-3491] module 'D_flip_flop' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/D_flip_flop.vhd:20' bound to instance 'display_enable_ff' of component 'D_flip_flop' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:587]
+INFO: [Synth 8-3491] module 'D_flip_flop' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/D_flip_flop.vhd:20' bound to instance 'display_enable_ff' of component 'D_flip_flop' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:464]
 INFO: [Synth 8-638] synthesizing module 'D_flip_flop' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/D_flip_flop.vhd:32]
 	Parameter initial_state bound to: 1'b0 
 INFO: [Synth 8-256] done synthesizing module 'D_flip_flop' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/D_flip_flop.vhd:32]
-INFO: [Synth 8-3491] module 'dynamic_7_segment_display_controller_reg' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/dynamic_7_segment_display_controller_reg.vhd:14' bound to instance 'display_controller_inst' of component 'dynamic_7_segment_display_controller_reg' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:600]
+INFO: [Synth 8-3491] module 'dynamic_7_segment_display_controller_reg' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/dynamic_7_segment_display_controller_reg.vhd:14' bound to instance 'display_controller_inst' of component 'dynamic_7_segment_display_controller_reg' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:477]
 INFO: [Synth 8-638] synthesizing module 'dynamic_7_segment_display_controller_reg' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/dynamic_7_segment_display_controller_reg.vhd:62]
 INFO: [Synth 8-256] done synthesizing module 'dynamic_7_segment_display_controller_reg' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/dynamic_7_segment_display_controller_reg.vhd:62]
 INFO: [Synth 8-638] synthesizing module 'PS2_basic_interface' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/PS2_basic_interface.vhd:16]
@@ -137,8 +134,135 @@ INFO: [Synth 8-256] done synthesizing module 'PS2_operating_unit' (0#1) [C:/xup/
 INFO: [Synth 8-638] synthesizing module 'PS2_basic_fsm' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/PS2_basic_fsm.vhd:19]
 INFO: [Synth 8-256] done synthesizing module 'PS2_basic_fsm' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/PS2_basic_fsm.vhd:19]
 INFO: [Synth 8-256] done synthesizing module 'PS2_basic_interface' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/sources_1/new/PS2_basic_interface.vhd:16]
+	Parameter initial_state bound to: 1'b0 
+INFO: [Synth 8-3491] module 'D_flip_flop' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/D_flip_flop.vhd:20' bound to instance 'Inst_D_flip_flop_PS2_end_data' of component 'D_flip_flop' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:531]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd:13' bound to instance 'reg_obj1_hpos_aux' of component 'register_10_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:540]
+INFO: [Synth 8-638] synthesizing module 'register_10_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd:22]
+INFO: [Synth 8-256] done synthesizing module 'register_10_bits' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd:22]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd:13' bound to instance 'reg_obj1_vpos_aux' of component 'register_10_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:541]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd:13' bound to instance 'reg_obj2_hpos_aux' of component 'register_10_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:542]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd:13' bound to instance 'reg_obj2_vpos_aux' of component 'register_10_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:543]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd:13' bound to instance 'reg_obj3_hpos_aux' of component 'register_10_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:544]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd:13' bound to instance 'reg_obj3_vpos_aux' of component 'register_10_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:545]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd:13' bound to instance 'reg_obj1_hpos' of component 'register_10_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:548]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd:13' bound to instance 'reg_obj1_vpos' of component 'register_10_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:549]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd:13' bound to instance 'reg_obj2_hpos' of component 'register_10_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:550]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd:13' bound to instance 'reg_obj2_vpos' of component 'register_10_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:551]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd:13' bound to instance 'reg_obj3_hpos' of component 'register_10_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:552]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/position_register.vhd:13' bound to instance 'reg_obj3_vpos' of component 'register_10_bits' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:553]
+	Parameter initial_state bound to: 1'b0 
+INFO: [Synth 8-3491] module 'D_flip_flop' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/D_flip_flop.vhd:20' bound to instance 'Inst_D_flip_flop_VGA_re_vsync' of component 'D_flip_flop' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:559]
+INFO: [Synth 8-3491] module 'top_VGA_interface_objects' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/top_VGA_interface_objects.vhd:8' bound to instance 'peripheral_vga_interface_3_objects_inst' of component 'top_VGA_interface_objects' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:567]
+INFO: [Synth 8-638] synthesizing module 'top_VGA_interface_objects' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/top_VGA_interface_objects.vhd:28]
+INFO: [Synth 8-3491] module 'CE_generator_25MHz' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/imports/lesson1/CE_generator_25MHz.vhd:11' bound to instance 'CE_25MHz_inst' of component 'CE_generator_25MHz' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/top_VGA_interface_objects.vhd:112]
+INFO: [Synth 8-638] synthesizing module 'CE_generator_25MHz' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/imports/lesson1/CE_generator_25MHz.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'CE_generator_25MHz' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/imports/lesson1/CE_generator_25MHz.vhd:17]
+INFO: [Synth 8-3491] module 'vga_interface' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd:5' bound to instance 'VGA_inst' of component 'vga_interface' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/top_VGA_interface_objects.vhd:119]
+INFO: [Synth 8-638] synthesizing module 'vga_interface' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd:27]
+INFO: [Synth 8-3491] module 'horizontal_ctr' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/horizontal_ctr.vhd:5' bound to instance 'HORIZONTAL_COUNTER_INST' of component 'horizontal_ctr' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd:137]
+INFO: [Synth 8-638] synthesizing module 'horizontal_ctr' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/horizontal_ctr.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'horizontal_ctr' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/horizontal_ctr.vhd:12]
+INFO: [Synth 8-3491] module 'hsync_generator' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/hsync_generator.vhd:13' bound to instance 'HSYNC_GENERATOR_INST' of component 'hsync_generator' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd:150]
+INFO: [Synth 8-638] synthesizing module 'hsync_generator' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/hsync_generator.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'hsync_generator' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/hsync_generator.vhd:19]
+INFO: [Synth 8-3491] module 'edge_detector' declared at 'C:/xup/class_srcs/VHDL/edge_detector.vhd:10' bound to instance 'EDGE_DETECTOR_INST' of component 'edge_detector' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd:167]
+INFO: [Synth 8-638] synthesizing module 'edge_detector' [C:/xup/class_srcs/VHDL/edge_detector.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'edge_detector' (0#1) [C:/xup/class_srcs/VHDL/edge_detector.vhd:19]
+INFO: [Synth 8-3491] module 'vertical_ctr' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/vertical_ctr.vhd:5' bound to instance 'VERTICAL_COUNTER_INST' of component 'vertical_ctr' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd:184]
+INFO: [Synth 8-638] synthesizing module 'vertical_ctr' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/vertical_ctr.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'vertical_ctr' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/vertical_ctr.vhd:14]
+INFO: [Synth 8-3491] module 'vsync_generator' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/vsync_generator.vhd:13' bound to instance 'VSYNC_GENERATOR_INST' of component 'vsync_generator' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd:197]
+INFO: [Synth 8-638] synthesizing module 'vsync_generator' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/vsync_generator.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'vsync_generator' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/vsync_generator.vhd:19]
+INFO: [Synth 8-3491] module 'blank_generator' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/blank_generator.vhd:12' bound to instance 'BLANK_GENERATOR_INST' of component 'blank_generator' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd:211]
+INFO: [Synth 8-638] synthesizing module 'blank_generator' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/blank_generator.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'blank_generator' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/blank_generator.vhd:17]
+INFO: [Synth 8-3491] module 'rgb_generator_Nexys_4_DDR' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/rgb_generator_Nexys_4_DDR.vhd:11' bound to instance 'RGB_GENERATOR_INST' of component 'RGB_generator_Nexys_4_DDR' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd:223]
+INFO: [Synth 8-638] synthesizing module 'rgb_generator_Nexys_4_DDR' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/rgb_generator_Nexys_4_DDR.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'rgb_generator_Nexys_4_DDR' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/VGA_phase_3/lesson1.srcs/sources_1/new/rgb_generator_Nexys_4_DDR.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'vga_interface' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd:27]
+INFO: [Synth 8-3491] module 'edge_detector' declared at 'C:/xup/class_srcs/VHDL/edge_detector.vhd:10' bound to instance 'vsync_edge_inst' of component 'edge_detector' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/top_VGA_interface_objects.vhd:135]
+INFO: [Synth 8-3491] module 'objects_generator' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_generator.vhd:4' bound to instance 'objects_gen_inst' of component 'objects_generator' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/top_VGA_interface_objects.vhd:145]
+INFO: [Synth 8-638] synthesizing module 'objects_generator' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_generator.vhd:16]
+INFO: [Synth 8-3491] module 'object_1' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_1.vhd:6' bound to instance 'object_1_inst' of component 'object_1' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_generator.vhd:89]
+INFO: [Synth 8-638] synthesizing module 'object_1' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_1.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'object_1' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_1.vhd:19]
+INFO: [Synth 8-3491] module 'object_2' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_2.vhd:5' bound to instance 'object_2_inst' of component 'object_2' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_generator.vhd:102]
+INFO: [Synth 8-638] synthesizing module 'object_2' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_2.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'object_2' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_2.vhd:16]
+INFO: [Synth 8-3491] module 'object_3' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_3.vhd:4' bound to instance 'inst_object_3_generator' of component 'object_3' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_generator.vhd:112]
+INFO: [Synth 8-638] synthesizing module 'object_3' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_3.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'object_3' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_3.vhd:12]
+INFO: [Synth 8-3491] module 'colour_multiplexer' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/colour_multiplexer.vhd:4' bound to instance 'mux_inst' of component 'colour_multiplexer' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_generator.vhd:124]
+INFO: [Synth 8-638] synthesizing module 'colour_multiplexer' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/colour_multiplexer.vhd:24]
+INFO: [Synth 8-256] done synthesizing module 'colour_multiplexer' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/colour_multiplexer.vhd:24]
+INFO: [Synth 8-256] done synthesizing module 'objects_generator' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/object_generator.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'top_VGA_interface_objects' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/vivadou_CEP/phase_3/phase_3.srcs/sources_1/new/top_VGA_interface_objects.vhd:28]
+INFO: [Synth 8-3491] module 'mux_256c_32b' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/mux_256c_32b.vhd:12' bound to instance 'registers_peripheral_0_mux' of component 'mux_256c_32b' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:587]
+INFO: [Synth 8-638] synthesizing module 'mux_256c_32b' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/mux_256c_32b.vhd:36]
+INFO: [Synth 8-256] done synthesizing module 'mux_256c_32b' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/mux_256c_32b.vhd:36]
+INFO: [Synth 8-3491] module 'mux_256c_32b' declared at 'C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/imports/xup/class_srcs/VHDL/mux_256c_32b.vhd:12' bound to instance 'peripheral_mux' of component 'mux_256c_32b' [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:599]
 INFO: [Synth 8-256] done synthesizing module 'top_system_wrapper' (0#1) [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:81]
-WARNING: [Synth 8-3848] Net ps2_clear in module/entity top_system_wrapper does not have driver. [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:336]
+WARNING: [Synth 8-3848] Net sel_peripheral_0 in module/entity top_system_wrapper does not have driver. [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:305]
+WARNING: [Synth 8-3848] Net sel_peripheral_1 in module/entity top_system_wrapper does not have driver. [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:306]
+WARNING: [Synth 8-3848] Net sel_peripheral_2 in module/entity top_system_wrapper does not have driver. [C:/xup/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd:307]
+WARNING: [Synth 8-7129] Port blank in module colour_multiplexer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[9] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[8] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[7] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[6] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[5] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[4] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[3] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[2] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[1] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[0] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[9] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[8] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[7] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[6] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[5] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[4] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[3] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[2] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[1] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[0] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hctr[9] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hctr[8] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hctr[7] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hctr[6] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hctr[5] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hctr[4] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hctr[3] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hctr[2] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hctr[1] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port hctr[0] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vctr[9] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vctr[8] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vctr[7] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vctr[6] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vctr[5] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vctr[4] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vctr[3] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vctr[2] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vctr[1] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vctr[0] in module object_3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[9] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[8] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[7] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[6] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[5] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[4] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[3] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[2] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[1] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[0] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port re_vsync in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fe_vsync in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module CE_generator_25MHz is either unconnected or has no load
 WARNING: [Synth 8-7129] Port arriving_bits[10] in module pr_8_data_received is either unconnected or has no load
 WARNING: [Synth 8-7129] Port arriving_bits[9] in module pr_8_data_received is either unconnected or has no load
 WARNING: [Synth 8-7129] Port arriving_bits[0] in module pr_8_data_received is either unconnected or has no load
@@ -176,18 +300,18 @@ WARNING: [Synth 8-7129] Port M03_ARESETN in module system_microblaze_0_axi_perip
 WARNING: [Synth 8-7129] Port S00_ACLK in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
 WARNING: [Synth 8-7129] Port S00_ARESETN in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1579.418 ; gain = 566.711
+Finished RTL Elaboration : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1582.496 ; gain = 570.586
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1579.418 ; gain = 566.711
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1582.496 ; gain = 570.586
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1579.418 ; gain = 566.711
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1582.496 ; gain = 570.586
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 1579.418 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.083 . Memory (MB): peak = 1582.496 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
@@ -236,40 +360,8 @@ Parsing XDC File [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs
 Finished Parsing XDC File [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/Pmods_SWT_BTN.xdc]
 INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/Pmods_SWT_BTN.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_system_wrapper_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/top_system_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-Parsing XDC File [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/seven_segment_display_Nexys_4_DDR.xdc]
-Finished Parsing XDC File [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/seven_segment_display_Nexys_4_DDR.xdc]
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/class_srcs/Constraints/seven_segment_display_Nexys_4_DDR.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_system_wrapper_propImpl.xdc].
-Resolution: To avoid this warning, move constraints listed in [.Xil/top_system_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
 Parsing XDC File [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc]
-WARNING: [Vivado 12-584] No ports matched 'CLK100MHZ'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:9]
-WARNING: [Vivado 12-584] No ports matched 'CLK100MHZ'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:10]
-WARNING: [Vivado 12-584] No ports matched 'CPU_RESETN'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:13]
-WARNING: [Vivado 12-584] No ports matched 'LED[0]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:16]
-WARNING: [Vivado 12-584] No ports matched 'LED[1]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:17]
-WARNING: [Vivado 12-584] No ports matched 'LED[2]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:18]
-WARNING: [Vivado 12-584] No ports matched 'LED[3]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:19]
-WARNING: [Vivado 12-584] No ports matched 'LED[4]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:20]
-WARNING: [Vivado 12-584] No ports matched 'LED[5]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:21]
-WARNING: [Vivado 12-584] No ports matched 'LED[6]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:22]
-WARNING: [Vivado 12-584] No ports matched 'LED[7]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:23]
-WARNING: [Vivado 12-584] No ports matched 'LED[8]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:24]
-WARNING: [Vivado 12-584] No ports matched 'LED[9]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:25]
-WARNING: [Vivado 12-584] No ports matched 'LED[10]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:26]
-WARNING: [Vivado 12-584] No ports matched 'LED[11]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:27]
-WARNING: [Vivado 12-584] No ports matched 'LED[12]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:28]
-WARNING: [Vivado 12-584] No ports matched 'LED[13]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:29]
-WARNING: [Vivado 12-584] No ports matched 'LED[14]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:30]
-WARNING: [Vivado 12-584] No ports matched 'LED[15]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:31]
-WARNING: [Vivado 12-584] No ports matched 'AN[0]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:44]
-WARNING: [Vivado 12-584] No ports matched 'AN[1]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:45]
-WARNING: [Vivado 12-584] No ports matched 'AN[2]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:46]
-WARNING: [Vivado 12-584] No ports matched 'AN[3]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:47]
-WARNING: [Vivado 12-584] No ports matched 'AN[4]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:48]
-WARNING: [Vivado 12-584] No ports matched 'AN[5]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:49]
-WARNING: [Vivado 12-584] No ports matched 'AN[6]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:50]
-WARNING: [Vivado 12-584] No ports matched 'AN[7]'. [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc:51]
 Finished Parsing XDC File [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc]
-WARNING: [Project 1-498] One or more constraints failed evaluation while reading constraint file [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc] and the design contains unresolved black boxes. These constraints will be read post-synthesis (as long as their source constraint file is marked as used_in_implementation) and should be applied correctly then. You should review the constraints listed in the file [.Xil/top_system_wrapper_propImpl.xdc] and check the run log file to verify that these constraints were correctly applied.
 INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_system_wrapper_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/top_system_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
 Parsing XDC File [C:/xup/uBlaze_2/uBlaze_2.srcs/constrs_1/imports/xup/keyboard_phase_3_improvement/keyboard_phase_3.srcs/constrs_1/imports/Constraints/Nexys4DDR_PS2.xdc]
@@ -280,24 +372,24 @@ Parsing XDC File [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/dont_touch.xdc]
 Finished Parsing XDC File [C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1677.152 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1681.105 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
 El sistema no puede encontrar la ruta especificada.
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1677.152 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 1681.105 ; gain = 0.000
 WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'system_wrapper_inst/system_i/microblaze_0_local_memory/lmb_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished Constraint Validation : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a100tcsg324-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
@@ -417,7 +509,7 @@ Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/axi_
 Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/rst_mig_7series_0_81M. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/periph_sel_ip. (constraint file  auto generated constraint).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'PS2_basic_fsm'
 ---------------------------------------------------------------------------------------------------
@@ -431,32 +523,42 @@ INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in modul
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'one-hot' in module 'PS2_basic_fsm'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:32 ; elapsed = 00:00:35 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
 ---------------------------------------------------------------------------------
 Detailed RTL Component Info : 
 +---Adders : 
+	   3 Input   33 Bit       Adders := 2     
 	   2 Input   17 Bit       Adders := 1     
+	   2 Input   12 Bit       Adders := 2     
+	   2 Input   10 Bit       Adders := 2     
+	   3 Input   10 Bit       Adders := 1     
 	   2 Input    4 Bit       Adders := 1     
 	   2 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 1     
 +---XORs : 
 	   9 Input      1 Bit         XORs := 1     
 +---Registers : 
 	               17 Bit    Registers := 1     
+	               12 Bit    Registers := 1     
 	               11 Bit    Registers := 1     
-	                8 Bit    Registers := 18    
+	               10 Bit    Registers := 14    
+	                8 Bit    Registers := 9     
 	                5 Bit    Registers := 1     
-	                4 Bit    Registers := 1     
+	                4 Bit    Registers := 4     
 	                3 Bit    Registers := 1     
-	                1 Bit    Registers := 7     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 14    
 +---Muxes : 
-	   2 Input   32 Bit        Muxes := 3     
+	   2 Input   32 Bit        Muxes := 2     
+	   2 Input   12 Bit        Muxes := 3     
+	   3 Input   11 Bit        Muxes := 1     
 	   9 Input    8 Bit        Muxes := 1     
 	   5 Input    5 Bit        Muxes := 1     
 	   2 Input    5 Bit        Muxes := 1     
-	   2 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 4     
 	   2 Input    3 Bit        Muxes := 1     
 	   2 Input    1 Bit        Muxes := 4     
 	   5 Input    1 Bit        Muxes := 1     
@@ -476,36 +578,34 @@ Finished Part Resource Summary
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
-WARNING: [Synth 8-7129] Port M00_ACLK in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port M00_ARESETN in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port M01_ACLK in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port M01_ARESETN in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port M02_ACLK in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port M02_ARESETN in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port M03_ACLK in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port M03_ARESETN in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port S00_ACLK in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
-WARNING: [Synth 8-7129] Port S00_ARESETN in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[9] in module top_VGA_interface_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[8] in module top_VGA_interface_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[7] in module top_VGA_interface_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[6] in module top_VGA_interface_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[5] in module top_VGA_interface_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[4] in module top_VGA_interface_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[3] in module top_VGA_interface_objects is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:34 ; elapsed = 00:00:37 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:38 ; elapsed = 00:00:41 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished Timing Optimization : Time (s): cpu = 00:00:38 ; elapsed = 00:00:41 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished Technology Mapping : Time (s): cpu = 00:00:38 ; elapsed = 00:00:41 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -523,37 +623,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished IO Insertion : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -605,45 +705,44 @@ Report Cell Usage:
 |16    |system_rst_clk_wiz_1_100M_0_bbox    |     1|
 |17    |system_rst_mig_7series_0_81M_0_bbox |     1|
 |18    |system_xbar_0_bbox                  |     1|
-|19    |CARRY4                              |     4|
-|20    |LUT1                                |     2|
-|21    |LUT2                                |     4|
-|22    |LUT3                                |     7|
-|23    |LUT4                                |    17|
-|24    |LUT5                                |    13|
-|25    |LUT6                                |    38|
-|26    |MUXF7                               |     8|
-|27    |FDCE                                |    94|
-|28    |FDPE                                |     3|
-|29    |FDRE                                |    34|
-|30    |FDSE                                |    64|
-|31    |IBUF                                |    33|
-|32    |OBUF                                |    33|
+|19    |CARRY4                              |    16|
+|20    |LUT1                                |    11|
+|21    |LUT2                                |    25|
+|22    |LUT3                                |     9|
+|23    |LUT4                                |    25|
+|24    |LUT5                                |    27|
+|25    |LUT6                                |    34|
+|26    |MUXF7                               |     3|
+|27    |FDCE                                |    42|
+|28    |FDPE                                |     5|
+|29    |FDRE                                |    49|
+|30    |IBUF                                |    33|
+|31    |OBUF                                |    47|
 +------+------------------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 1682.262 ; gain = 670.352
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 11 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:17 . Memory (MB): peak = 1677.164 ; gain = 566.711
-Synthesis Optimization Complete : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1677.164 ; gain = 664.457
+Synthesis finished with 0 errors, 0 critical warnings and 42 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:20 ; elapsed = 00:00:40 . Memory (MB): peak = 1682.262 ; gain = 570.586
+Synthesis Optimization Complete : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 1682.262 ; gain = 670.352
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1677.164 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 12 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 1682.262 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 19 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-140] Inserted 1 IBUFs to IO ports without IO buffers.
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1677.164 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1682.262 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
 El sistema no puede encontrar la ruta especificada.
-Synth Design complete | Checksum: d20bec4c
+Synth Design complete | Checksum: 5861dda0
 INFO: [Common 17-83] Releasing license: Synthesis
-126 Infos, 84 Warnings, 0 Critical Warnings and 0 Errors encountered.
+187 Infos, 112 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1677.164 ; gain = 1075.707
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1677.164 ; gain = 0.000
+synth_design: Time (s): cpu = 00:00:44 ; elapsed = 00:00:49 . Memory (MB): peak = 1682.262 ; gain = 1079.012
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1682.262 ; gain = 0.000
 INFO: [Common 17-1381] The checkpoint 'C:/xup/uBlaze_2/uBlaze_2.runs/synth_1/top_system_wrapper.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file top_system_wrapper_utilization_synth.rpt -pb top_system_wrapper_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Sat Nov 28 17:55:41 2026...
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 10 14:23:36 2026...

@@ -3,8 +3,7 @@ use IEEE.STD_LOGIC_1164.ALL;
 
 entity objects_generator is
     Port (
-        clk          : in  STD_LOGIC;
-        reset        : in  STD_LOGIC;
+        reset,clk        : in  STD_LOGIC;
         hctr         : in  STD_LOGIC_VECTOR(9 downto 0);
         vctr         : in  STD_LOGIC_VECTOR(9 downto 0);
         re_vsync, fe_vsync        : in  STD_LOGIC := '0';
@@ -17,7 +16,7 @@ end objects_generator;
 architecture Behavioral of objects_generator is
 
     component object_1
-        Port ( clk : in std_logic;
+          Port ( clk : in std_logic;
            reset : in std_logic;
            hctr : in STD_LOGIC_VECTOR(9 downto 0);
            vctr : in STD_LOGIC_VECTOR(9 downto 0);
@@ -25,16 +24,14 @@ architecture Behavioral of objects_generator is
            object_1_hposition : in STD_LOGIC_VECTOR(9 downto 0);
            object_1_vposition : in STD_LOGIC_VECTOR(9 downto 0);
            
-           object_1_colour : out std_logic_vector(11 downto 0) := "000000000011";  
-           object_1_on : out std_logic); 
+           object_1_colour : out std_logic_vector(11 downto 0);  
+           object_1_on : out std_logic);
     end component;
     
     
 
     component object_2
         Port (
-         clk : in std_logic;
-           reset : in std_logic;
         hctr     : in  STD_LOGIC_VECTOR(9 downto 0);
         vctr     : in  STD_LOGIC_VECTOR(9 downto 0);
 
@@ -47,7 +44,7 @@ architecture Behavioral of objects_generator is
     end component;
     
     component object_3 is
-        Port ( clk,reset : in STD_LOGIC;
+        Port (clk, reset : in STD_LOGIC;
            object_3_hposition,object_3_vposition : in STD_LOGIC_VECTOR(9 downto 0);
            hctr,vctr: in STD_LOGIC_VECTOR(9 downto 0);
            object_3_colour : out STD_LOGIC_VECTOR (11 downto 0);
@@ -91,8 +88,8 @@ begin
     
     object_1_inst: object_1
    port map (
-      clk                            => clk,                          
-      reset                          => reset,                        
+   clk => clk,
+    reset => reset,
       hctr(9 downto 0)               => hctr(9 downto 0),             
       object_1_hposition(9 downto 0) => object_1_hposition(9 downto 0),
       object_1_vposition(9 downto 0) => object_1_vposition(9 downto 0),
@@ -104,8 +101,6 @@ begin
 
     object_2_inst : object_2
         port map (
-        clk                            => clk,                          
-      reset                          => reset, 
       hctr(9 downto 0)               => hctr(9 downto 0),             
       object_2_hposition(9 downto 0) => object_2_hposition(9 downto 0),
       object_2_vposition(9 downto 0) => object_2_vposition(9 downto 0),
@@ -136,8 +131,8 @@ begin
       object_2_colour  => object_2_colour,
       object_2_on => object_2_on,
       
-      object_3_colour  => (others => '0'),
-      object_3_on => '0',
+      object_3_colour  => object_3_colour,
+      object_3_on => object_3_on,
       pixel_colour => pixel_colour
    );
 

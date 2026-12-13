@@ -67,14 +67,14 @@ entity top_system_wrapper is
         
         -- PS/2 keyboard
         kbclk  : in std_logic;
-        kbdata : in std_logic
+        kbdata : in std_logic;
         
         --VGA
---       VGA_hsync  :  out  std_logic;
---      VGA_vsync  :  out  std_logic;
---      VGA_B      :  out  std_logic_vector(3 downto 0);
---      VGA_G      :  out  std_logic_vector(3 downto 0);
---      VGA_R      :  out  std_logic_vector(3 downto 0)
+      VGA_hsync  :  out  std_logic;
+      VGA_vsync  :  out  std_logic;
+      VGA_B      :  out  std_logic_vector(3 downto 0);
+      VGA_G      :  out  std_logic_vector(3 downto 0);
+      VGA_R      :  out  std_logic_vector(3 downto 0)
     );
 end top_system_wrapper;
 
@@ -242,18 +242,7 @@ component system_wrapper
     -----------------------------------------
     -- PROJECT 4
     -----------------------------------------
-    component top_VGA_interface_objects
-   port (
-      clk        :  in  std_logic;
-      CPU_RESETN :  in  std_logic;
-      SW         :  in  std_logic_vector(15 downto 0);
-      VGA_hsync  :  out  std_logic;
-      VGA_vsync  :  out  std_logic;
-      VGA_B      :  out  std_logic_vector(3 downto 0);
-      VGA_G      :  out  std_logic_vector(3 downto 0);
-      VGA_R      :  out  std_logic_vector(3 downto 0)
-   );
-   end component;
+    
    
    component PS2_basic_interface is
     port (
@@ -267,6 +256,36 @@ component system_wrapper
     );
 end component;
 
+  component top_VGA_interface_objects is
+    port (
+      clk                : in  STD_LOGIC;
+      reset              : in  STD_LOGIC;
+      object_1_hposition : in  STD_LOGIC_VECTOR (9 downto 0);
+      object_1_vposition : in  STD_LOGIC_VECTOR (9 downto 0);
+      object_2_hposition : in  STD_LOGIC_VECTOR (9 downto 0);
+      object_2_vposition : in  STD_LOGIC_VECTOR (9 downto 0);
+      object_3_hposition : in  STD_LOGIC_VECTOR (9 downto 0);
+      object_3_vposition : in  STD_LOGIC_VECTOR (9 downto 0);
+      re_vsync_out       : out STD_LOGIC;
+      fe_vsync_out       : out STD_LOGIC;
+      VGA_hsync          : out STD_LOGIC;
+      VGA_vsync          : out STD_LOGIC;
+      VGA_R              : out STD_LOGIC_VECTOR (3 downto 0);
+      VGA_G              : out STD_LOGIC_VECTOR (3 downto 0);
+      VGA_B              : out STD_LOGIC_VECTOR (3 downto 0)
+    );
+  end component;
+  
+  component register_10_bits is
+    port (
+      clk   : in  STD_LOGIC;
+      reset : in  STD_LOGIC;
+      ce    : in  STD_LOGIC;
+      d     : in  STD_LOGIC_VECTOR (9 downto 0);
+      q     : out STD_LOGIC_VECTOR (9 downto 0)
+    );
+  end component;
+
     --------------------------------------------------------------------
     -- INTERNAL SIGNALS
     --------------------------------------------------------------------
@@ -277,67 +296,98 @@ end component;
 -- MicroBlaze data interface
 signal microblaze_data_in  : std_logic_vector(31 downto 0);
 signal microblaze_data_out : std_logic_vector(31 downto 0);
-
 -- Peripheral interface
 signal peripheral_address : std_logic_vector(31 downto 0);
 signal peripheral_read_enable  : std_logic;
 signal peripheral_write_enable : std_logic;
 
+ -- Decodificadores
+  signal sel_peripheral_0          : STD_LOGIC;
+  signal sel_peripheral_1          : STD_LOGIC;
+  signal sel_peripheral_2          : STD_LOGIC;
+  signal sel_register_0            : STD_LOGIC;
+  signal sel_register_1            : STD_LOGIC;
+  signal sel_register_2            : STD_LOGIC;
+  signal sel_register_3            : STD_LOGIC;
+  signal sel_register_4            : STD_LOGIC;
+  signal sel_register_5            : STD_LOGIC;
+  signal sel_register_6            : STD_LOGIC;
+  signal sel_register_7            : STD_LOGIC;
+  signal sel_register_8            : STD_LOGIC;
     
-    --buttons
-signal buttons_no_bounce    : std_logic_vector(4 downto 0);
- -- Display enable
-    signal en_display : std_logic;
-    signal ce_D_flip_flop_en_display : std_logic;
+-- Periférico 0 (7 segmentos & Botones)
+  signal en_digit0, en_digit1, en_digit2, en_digit3 : STD_LOGIC;
+  signal en_digit4, en_digit5, en_digit6, en_digit7 : STD_LOGIC;
+  signal ce_D_flip_flop_en_display : STD_LOGIC;
+  signal en_display                : STD_LOGIC;
+  signal buttons_no_bounce         : STD_LOGIC_VECTOR (4 downto 0);
+  signal input_peripheral_0_reg_0  : STD_LOGIC_VECTOR (31 downto 0);
+  signal input_peripheral_0        : STD_LOGIC_VECTOR (31 downto 0);
 
-    signal sel_peripheral : STD_LOGIC_VECTOR(15 downto 0);
-    signal sel_register   : STD_LOGIC_VECTOR(15 downto 0);
+  -- Periférico 1 (Teclado PS/2)
+  signal ps2_data                  : STD_LOGIC_VECTOR (7 downto 0);
+  signal ps2_parity_error          : STD_LOGIC;
+  signal ps2_end_data              : STD_LOGIC;
+  signal ps2_end_data_reg          : STD_LOGIC;
+  signal reset_end_data_flip_flop  : STD_LOGIC;
+  signal ps2_ff_sync_reset         : STD_LOGIC;
+  signal input_peripheral_1        : STD_LOGIC_VECTOR (31 downto 0);
 
-    -- Multiplexer outputs
-    signal peripheral_mux_out : STD_LOGIC_VECTOR(31 downto 0);
-    signal register_mux_out   : STD_LOGIC_VECTOR(31 downto 0);
+  -- Periférico 2 (VGA 3 objetos con doble registro)
+  signal ce_obj1_hpos_aux, ce_obj1_vpos_aux : STD_LOGIC;
+  signal ce_obj2_hpos_aux, ce_obj2_vpos_aux : STD_LOGIC;
+  signal ce_obj3_hpos_aux, ce_obj3_vpos_aux : STD_LOGIC;
+  signal obj1_hpos_aux, obj1_vpos_aux       : STD_LOGIC_VECTOR (9 downto 0);
+  signal obj2_hpos_aux, obj2_vpos_aux       : STD_LOGIC_VECTOR (9 downto 0);
+  signal obj3_hpos_aux, obj3_vpos_aux       : STD_LOGIC_VECTOR (9 downto 0);
+  signal obj1_hpos, obj1_vpos               : STD_LOGIC_VECTOR (9 downto 0);
+  signal obj2_hpos, obj2_vpos               : STD_LOGIC_VECTOR (9 downto 0);
+  signal obj3_hpos, obj3_vpos               : STD_LOGIC_VECTOR (9 downto 0);
+  signal re_vsync_vga, fe_vsync_vga         : STD_LOGIC;
+  signal re_vsync_reg                       : STD_LOGIC;
+  signal reset_re_vsync_flip_flop           : STD_LOGIC;
+  signal vga_ff_sync_reset                  : STD_LOGIC;
+  signal input_peripheral_2                 : STD_LOGIC_VECTOR (31 downto 0);
 
-    -- Display segment data
-    signal digit0_data : STD_LOGIC_VECTOR(7 downto 0);
-    signal digit1_data : STD_LOGIC_VECTOR(7 downto 0);
-    signal digit2_data : STD_LOGIC_VECTOR(7 downto 0);
-    signal digit3_data : STD_LOGIC_VECTOR(7 downto 0);
-    signal digit4_data : STD_LOGIC_VECTOR(7 downto 0);
-    signal digit5_data : STD_LOGIC_VECTOR(7 downto 0);
-    signal digit6_data : STD_LOGIC_VECTOR(7 downto 0);
-    signal digit7_data : STD_LOGIC_VECTOR(7 downto 0);
-    
-    signal en_digit7 :std_logic;
-    signal en_digit6 :std_logic;
-    signal en_digit5 :std_logic;
-    signal en_digit4 :std_logic;
-    signal en_digit3 :std_logic;
-    signal en_digit2 :std_logic;
-    signal en_digit1 :std_logic;
-    signal en_digit0 :std_logic;
-
-    signal channel_0_input: std_logic_vector(31 downto 0);
-        signal channel_14_input: std_logic_vector(31 downto 0);
-    signal channel_15_input: std_logic_vector(31 downto 0);
-
-
--- PS/2 keyboard interface
-signal ps2_data         : std_logic_vector(7 downto 0);
-signal ps2_parity_error : std_logic;
-signal ps2_end_data     : std_logic;
-signal ps2_peripheral_data : std_logic_vector(31 downto 0);
-
---------------------------------------------------------------------
--- PS/2 DATA HOLDING REGISTERS
-signal ps2_data_reg  : std_logic_vector(7 downto 0);
-signal ps2_ready_reg : std_logic;
-signal ps2_error_reg : std_logic;
-
-signal ps2_clear : std_logic;
-
+  -- Periféricos auxiliares 14 y 15
+  signal input_peripheral_14       : STD_LOGIC_VECTOR (31 downto 0);
+  signal input_peripheral_15       : STD_LOGIC_VECTOR (31 downto 0);
 
 begin
       resetn <= not reset;
+       -- Habilitaciones de escritura Periférico 0 (Display 7 segmentos)
+  en_digit0 <= sel_peripheral_0 and sel_register_0 and peripheral_write_enable;
+  en_digit1 <= sel_peripheral_0 and sel_register_1 and peripheral_write_enable;
+  en_digit2 <= sel_peripheral_0 and sel_register_2 and peripheral_write_enable;
+  en_digit3 <= sel_peripheral_0 and sel_register_3 and peripheral_write_enable;
+  en_digit4 <= sel_peripheral_0 and sel_register_4 and peripheral_write_enable;
+  en_digit5 <= sel_peripheral_0 and sel_register_5 and peripheral_write_enable;
+  en_digit6 <= sel_peripheral_0 and sel_register_6 and peripheral_write_enable;
+  en_digit7 <= sel_peripheral_0 and sel_register_7 and peripheral_write_enable;
+  ce_D_flip_flop_en_display <= sel_peripheral_0 and sel_register_8 and peripheral_write_enable;
+
+  -- Reset biestable PS/2 (Periférico 1, Reg 0)
+  reset_end_data_flip_flop <= sel_peripheral_1 and sel_register_0 and peripheral_write_enable;
+  ps2_ff_sync_reset        <= resetn or reset_end_data_flip_flop;
+
+  -- Habilitaciones de escritura Periférico 2 (VGA: Regs 0..5 posiciones, Reg 6 reset re_vsync)
+  ce_obj1_hpos_aux         <= sel_peripheral_2 and sel_register_0 and peripheral_write_enable;
+  ce_obj1_vpos_aux         <= sel_peripheral_2 and sel_register_1 and peripheral_write_enable;
+  ce_obj2_hpos_aux         <= sel_peripheral_2 and sel_register_2 and peripheral_write_enable;
+  ce_obj2_vpos_aux         <= sel_peripheral_2 and sel_register_3 and peripheral_write_enable;
+  ce_obj3_hpos_aux         <= sel_peripheral_2 and sel_register_4 and peripheral_write_enable;
+  ce_obj3_vpos_aux         <= sel_peripheral_2 and sel_register_5 and peripheral_write_enable;
+  reset_re_vsync_flip_flop <= sel_peripheral_2 and sel_register_6 and peripheral_write_enable;
+  vga_ff_sync_reset        <= resetn or reset_re_vsync_flip_flop;
+
+  -- Buses de entrada 32 bits hacia MicroBlaze
+  input_peripheral_0_reg_0 <= x"000000" & "000" & buttons_no_bounce;
+  input_peripheral_1       <= x"00000" & "00" & ps2_end_data_reg & ps2_parity_error & ps2_data;
+  input_peripheral_2       <= x"0000000" & "000" & re_vsync_reg;
+  input_peripheral_14      <= x"0000000" & PMOD_SWT;
+  input_peripheral_15      <= x"0000000" & PMOD_BTN;
+
+  -- MicroBlaze System Wrapper
 system_wrapper_inst: system_wrapper
    port map (
       reset                                  => reset,                                
@@ -367,13 +417,6 @@ system_wrapper_inst: system_wrapper
       ddr2_sdram_dqs_p(1 downto 0)           => ddr2_sdram_dqs_p(1 downto 0)         
    );
    
-       CE_generator_inst : CE_generator_1kHz
-        port map (
-            clk => sys_clock,
-            reset      => resetn,
-            ce_1kHz    => ce_1kHz
-        );
-        
        
         
 --------------------------------------------------------------------
@@ -381,209 +424,43 @@ system_wrapper_inst: system_wrapper
     -- Address bits 7 downto 0
     register_decoder_inst : decoder_8_bit
 port map (
-    sel => peripheral_address(7 downto 0),
+      sel => peripheral_address(7 downto 0),
+      Q0  => sel_register_0,
+      Q1  => sel_register_1,
+      Q2  => sel_register_2,
+      Q3  => sel_register_3,
+      Q4  => sel_register_4,
+      Q5  => sel_register_5,
+      Q6  => sel_register_6,
+      Q7  => sel_register_7,
+      Q8  => sel_register_8,
+      Q9  => open, Q10 => open, Q11 => open, Q12 => open,
+      Q13 => open, Q14 => open, Q15 => open
+    );
+    
+     -- Generador 1 kHz y antirrebote botones
+  Inst_CE_generator_1kHz : CE_generator_1kHz
+    port map (
+      clk => sys_clock,
+      reset      => resetn,
+      ce_1kHz    => ce_1kHz
+    );
 
-    Q0  => sel_register(0),
-    Q1  => sel_register(1),
-    Q2  => sel_register(2),
-    Q3  => sel_register(3),
-    Q4  => sel_register(4),
-    Q5  => sel_register(5),
-    Q6  => sel_register(6),
-    Q7  => sel_register(7),
-    Q8  => sel_register(8),
-    Q9  => sel_register(9),
-    Q10 => sel_register(10),
-    Q11 => sel_register(11),
-    Q12 => sel_register(12),
-    Q13 => sel_register(13),
-    Q14 => sel_register(14),
-    Q15 => sel_register(15)
-        );
-        
-         --------------------------------------------------------------------
-    -- PERIPHERAL DECODER
-    -- Address bits 15 downto 8
-    peripheral_decoder_inst : decoder_8_bit
-        port map (
-            sel => peripheral_address(15 downto 8),
-
-            Q0 => sel_peripheral(0),
-            Q1 => sel_peripheral(1),
-            Q2 => sel_peripheral(2),
-            Q3 => sel_peripheral(3),
-            Q4 => sel_peripheral(4),
-            Q5 => sel_peripheral(5),
-            Q6 => sel_peripheral(6),
-            Q7 => sel_peripheral(7),
-            Q8 => sel_peripheral(8),
-            Q9 => sel_peripheral(9),
-            Q10 => sel_peripheral(10),
-            Q11 => sel_peripheral(11),
-            Q12 => sel_peripheral(12),
-            Q13 => sel_peripheral(13),
-            Q14 => sel_peripheral(14),
-            Q15 => sel_peripheral(15)
-        );
-        
+  register_5_bits_inst : register_5_bits
+    port map (
+      clk   => sys_clock,
+      reset => resetn,
+      d     => BTN,
+      ce    => ce_1kHz,
+      q     => buttons_no_bounce
+    );
         
 --------------------------------------------------------------------
     -- INPUT PERIPHERAL 0 REGISTER MULTIPLEXER
         -- Buttons are register 0 of input peripheral 0
-
-        register_mux_inst : mux_256c_32b
-port map (
-    sel => peripheral_address(7 downto 0),
-
-    channel_0_input => channel_0_input,
-
-            channel_1_input => x"00000000",
-            channel_2_input => x"00000000",
-            channel_3_input => x"00000000",
-            channel_4_input => x"00000000",
-            channel_5_input => x"00000000",
-            channel_6_input => x"00000000",
-            channel_7_input => x"00000000",
-            channel_8_input => x"00000000",
-            channel_9_input => x"00000000",
-            channel_10_input => x"00000000",
-            channel_11_input => x"00000000",
-            channel_12_input => x"00000000",
-            channel_13_input => x"00000000",
-            channel_14_input => x"00000000",
-            channel_15_input => x"00000000",
-
-            mux_out => register_mux_out
-        );
-
-    channel_0_input <= x"000000" & "000" & buttons_no_bounce;
-    --p4
-    
-    process(sys_clock)
-begin
-    if rising_edge(sys_clock) then
-        if resetn = '1' then
-            ps2_data_reg  <= (others => '0');
-            ps2_ready_reg <= '0';
-            ps2_error_reg <= '0';
-
-        else
-            -- MicroBlaze clears the ready flag
-            if ps2_clear = '1' then
-                ps2_ready_reg <= '0';
-            end if;
-
-            -- Capture the PS/2 output when a byte arrives
-            if ps2_end_data = '1' then
-                ps2_data_reg  <= ps2_data;
-                ps2_ready_reg <= '1';
-                ps2_error_reg <= ps2_parity_error;
-            end if;
-        end if;
-    end if;
-end process;
-
-
-    ps2_peripheral_data <=
-    "0000000000000000000000" &
-    ps2_error_reg &
-    ps2_ready_reg &
-    ps2_data_reg;
-    --------------------------------------------------------------------
-    -- INPUT PERIPHERAL MULTIPLEXER
-    --
-    -- Peripheral 0: 
-    -- Peripheral 14: PMOD switches
-    -- Peripheral 15: PMOD buttons
-    --------------------------------------------------------------------
-
-    peripheral_mux_inst : mux_256c_32b
-    port map (
-        sel => peripheral_address(15 downto 8),
-
-        channel_0_input => register_mux_out,
-        channel_1_input => ps2_peripheral_data, --P4
-
-        channel_2_input => x"00000000",
-        channel_3_input => x"00000000",
-        channel_4_input => x"00000000",
-        channel_5_input => x"00000000",
-        channel_6_input => x"00000000",
-        channel_7_input => x"00000000",
-        channel_8_input => x"00000000",
-        channel_9_input => x"00000000",
-        channel_10_input => x"00000000",
-        channel_11_input => x"00000000",
-        channel_12_input => x"00000000",
-        channel_13_input => x"00000000",
-
-        channel_14_input => channel_14_input,
-        channel_15_input => channel_15_input,
-
-        mux_out => peripheral_mux_out
-    );
-        
-                    channel_14_input <= x"0000000" & PMOD_SWT;
-            channel_15_input <= x"0000000" & PMOD_BTN;
-
-    --------------------------------------------------------------------
-    -- MICROBLAZE READ DATA
-    --------------------------------------------------------------------
-
-    microblaze_data_in <= peripheral_mux_out
-        when peripheral_read_enable = '1'
-        else (others => '0');
-
-
-    --------------------------------------------------------------------
-    -- OUTPUT PERIPHERAL 0: DISPLAY WRITE ENABLES
-    --------------------------------------------------------------------
-
-    en_digit0 <= sel_peripheral(0) and sel_register(0)
-                 and peripheral_write_enable;
-
-    en_digit1 <= sel_peripheral(0) and sel_register(1)
-                 and peripheral_write_enable;
-
-    en_digit2 <= sel_peripheral(0) and sel_register(2)
-                 and peripheral_write_enable;
-
-    en_digit3 <= sel_peripheral(0) and sel_register(3)
-                 and peripheral_write_enable;
-
-    en_digit4 <= sel_peripheral(0) and sel_register(4)
-                 and peripheral_write_enable;
-
-    en_digit5 <= sel_peripheral(0) and sel_register(5)
-                 and peripheral_write_enable;
-
-    en_digit6 <= sel_peripheral(0) and sel_register(6)
-                 and peripheral_write_enable;
-
-    en_digit7 <= sel_peripheral(0) and sel_register(7)
-                 and peripheral_write_enable;
-                 
-            --------------------------------------------------------------------
-            -- BUTTON DEBOUNCING
-            buttons_debounce_inst : register_5_bits
-        port map (
-            clk   => sys_clock,
-            reset => resetn,
-            d     => BTN,
-            ce    => ce_1kHz,
-            q     => buttons_no_bounce
-        );
-        
-        
-    --------------------------------------------------------------------
+-------------------------------------------------------------------
     -- DISPLAY ENABLE REGISTER: OUTPUT PERIPHERAL 0, REGISTER 8
     --------------------------------------------------------------------
-
-    ce_D_flip_flop_en_display <=
-        sel_peripheral(0) and
-        sel_register(8) and
-        peripheral_write_enable;
-
  display_enable_ff : D_flip_flop
         generic map (
             initial_state => '0'
@@ -603,15 +480,11 @@ end process;
             clk     => sys_clock,
             ce_1kHz => ce_1kHz,
 
-            digit0_D => digit0_data,
-            digit1_D => digit1_data,
-            digit2_D => digit2_data,
-            digit3_D => digit3_data,
-            digit4_D => digit4_data,
-            digit5_D => digit5_data,
-            digit6_D => digit6_data,
-            digit7_D => digit7_data,
-
+            digit0_D => microblaze_data_out(7 downto 0), digit1_D => microblaze_data_out(7 downto 0),
+            digit2_D => microblaze_data_out(7 downto 0), digit3_D => microblaze_data_out(7 downto 0),
+            digit4_D => microblaze_data_out(7 downto 0), digit5_D => microblaze_data_out(7 downto 0),
+            digit6_D => microblaze_data_out(7 downto 0), digit7_D => microblaze_data_out(7 downto 0),
+      
             en_display => en_display,
 
             en_digit7 => en_digit7,
@@ -643,79 +516,8 @@ end process;
             DP => DP
         );
         
-        --------------------------------------------------------------------
--- SEVEN-SEGMENT DIGIT REGISTERS
---------------------------------------------------------------------
 
-process(sys_clock)
-begin
-    if rising_edge(sys_clock) then
-
-        if resetn = '1' then
-
-            digit0_data <= x"FF";
-            digit1_data <= x"FF";
-            digit2_data <= x"FF";
-            digit3_data <= x"FF";
-            digit4_data <= x"FF";
-            digit5_data <= x"FF";
-            digit6_data <= x"FF";
-            digit7_data <= x"FF";
-
-        else
-
-            if en_digit0 = '1' then
-                digit0_data <= microblaze_data_out(7 downto 0);
-            end if;
-
-            if en_digit1 = '1' then
-                digit1_data <= microblaze_data_out(7 downto 0);
-            end if;
-
-            if en_digit2 = '1' then
-                digit2_data <= microblaze_data_out(7 downto 0);
-            end if;
-
-            if en_digit3 = '1' then
-                digit3_data <= microblaze_data_out(7 downto 0);
-            end if;
-
-            if en_digit4 = '1' then
-                digit4_data <= microblaze_data_out(7 downto 0);
-            end if;
-
-            if en_digit5 = '1' then
-                digit5_data <= microblaze_data_out(7 downto 0);
-            end if;
-
-            if en_digit6 = '1' then
-                digit6_data <= microblaze_data_out(7 downto 0);
-            end if;
-
-            if en_digit7 = '1' then
-                digit7_data <= microblaze_data_out(7 downto 0);
-            end if;
-
-        end if;
-    end if;
-end process;
-
------------------------------------------------------------
-    -- PROJECT 4
-    ------------------------------------------
---    top_VGA_interface_objects_inst: top_VGA_interface_objects
---   port map (
---      clk               => sys_clock,             
---      CPU_RESETN        => resetn,      
---      SW(15 downto 0)   => SW(15 downto 0), 
---      VGA_hsync         => VGA_hsync,       
---      VGA_vsync         => VGA_vsync,       
---      VGA_B(3 downto 0) => VGA_B(3 downto 0),
---      VGA_G(3 downto 0) => VGA_G(3 downto 0),
---      VGA_R(3 downto 0) => VGA_R(3 downto 0)
---   );
-
--- PS/2 KEYBOARD INTERFACE
+-- PS/2 KEYBOARD INTERFACE  - peripheral 1
 PS2_keyboard_inst : entity work.PS2_basic_interface
     port map (
         clk          => sys_clock,
@@ -725,6 +527,88 @@ PS2_keyboard_inst : entity work.PS2_basic_interface
         data         => ps2_data,
         parity_error => ps2_parity_error,
         end_data     => ps2_end_data
+    );
+      Inst_D_flip_flop_PS2_end_data : D_flip_flop
+    generic map ( initial_state => '0' )
+    port map (
+      clk => sys_clock, sync_reset => ps2_ff_sync_reset, sync_preset => '0',
+      ce => ps2_end_data, d => '1', q => ps2_end_data_reg
+    );
+    
+     -- Doble banco de registros de 10 bits para VGA (Periférico 2)
+  -- Etapa 1 (_aux): captura dato escrito por MicroBlaze
+  reg_obj1_hpos_aux : register_10_bits port map (clk => sys_clock, reset => resetn, ce => ce_obj1_hpos_aux, d => microblaze_data_out(9 downto 0), q => obj1_hpos_aux);
+  reg_obj1_vpos_aux : register_10_bits port map (clk => sys_clock, reset => resetn, ce => ce_obj1_vpos_aux, d => microblaze_data_out(9 downto 0), q => obj1_vpos_aux);
+  reg_obj2_hpos_aux : register_10_bits port map (clk => sys_clock, reset => resetn, ce => ce_obj2_hpos_aux, d => microblaze_data_out(9 downto 0), q => obj2_hpos_aux);
+  reg_obj2_vpos_aux : register_10_bits port map (clk => sys_clock, reset => resetn, ce => ce_obj2_vpos_aux, d => microblaze_data_out(9 downto 0), q => obj2_vpos_aux);
+  reg_obj3_hpos_aux : register_10_bits port map (clk => sys_clock, reset => resetn, ce => ce_obj3_hpos_aux, d => microblaze_data_out(9 downto 0), q => obj3_hpos_aux);
+  reg_obj3_vpos_aux : register_10_bits port map (clk => sys_clock, reset => resetn, ce => ce_obj3_vpos_aux, d => microblaze_data_out(9 downto 0), q => obj3_vpos_aux);
+
+  -- Etapa 2: actualiza coordenadas estables en el flanco de bajada de vsync (fe_vsync_vga)
+  reg_obj1_hpos : register_10_bits port map (clk => sys_clock, reset => resetn, ce => fe_vsync_vga, d => obj1_hpos_aux, q => obj1_hpos);
+  reg_obj1_vpos : register_10_bits port map (clk => sys_clock, reset => resetn, ce => fe_vsync_vga, d => obj1_vpos_aux, q => obj1_vpos);
+  reg_obj2_hpos : register_10_bits port map (clk => sys_clock, reset => resetn, ce => fe_vsync_vga, d => obj2_hpos_aux, q => obj2_hpos);
+  reg_obj2_vpos : register_10_bits port map (clk => sys_clock, reset => resetn, ce => fe_vsync_vga, d => obj2_vpos_aux, q => obj2_vpos);
+  reg_obj3_hpos : register_10_bits port map (clk => sys_clock, reset => resetn, ce => fe_vsync_vga, d => obj3_hpos_aux, q => obj3_hpos);
+  reg_obj3_vpos : register_10_bits port map (clk => sys_clock, reset => resetn, ce => fe_vsync_vga, d => obj3_vpos_aux, q => obj3_vpos);
+
+--------------------------------------------------------------------
+-- VGA PERIPHERAL 2: COORDINATE REGISTER WRITE ENABLES
+--------------------------------------------------------------------                    
+  -- Biestable D para capturar fin de fotograma (re_vsync_vga)
+  Inst_D_flip_flop_VGA_re_vsync : D_flip_flop
+    generic map ( initial_state => '0' )
+    port map (
+      clk => sys_clock, sync_reset => vga_ff_sync_reset, sync_preset => '0',
+      ce => re_vsync_vga, d => '1', q => re_vsync_reg
+    );
+
+  -- Interfaz VGA de 3 objetos
+  peripheral_vga_interface_3_objects_inst : top_VGA_interface_objects
+    port map (
+      clk                => sys_clock,
+      reset              => resetn,
+      object_1_hposition => obj1_hpos,
+      object_1_vposition => obj1_vpos,
+      object_2_hposition => obj2_hpos,
+      object_2_vposition => obj2_vpos,
+      object_3_hposition => obj3_hpos,
+      object_3_vposition => obj3_vpos,
+      re_vsync_out       => re_vsync_vga,
+      fe_vsync_out       => fe_vsync_vga,
+      VGA_hsync          => VGA_hsync,
+      VGA_vsync          => VGA_vsync,
+      VGA_R              => VGA_R,
+      VGA_G              => VGA_G,
+      VGA_B              => VGA_B
+    );
+    
+    -- Multiplexores de lectura
+  registers_peripheral_0_mux : mux_256c_32b
+    port map (
+      sel => peripheral_address(7 downto 0),
+      channel_0_input  => input_peripheral_0_reg_0,
+      channel_1_input  => x"00000001", channel_2_input  => x"00000002", channel_3_input  => x"00000003",
+      channel_4_input  => x"00000004", channel_5_input  => x"00000005", channel_6_input  => x"00000006",
+      channel_7_input  => x"00000007", channel_8_input  => x"00000008", channel_9_input  => x"00000009",
+      channel_10_input => x"0000000A", channel_11_input => x"0000000B", channel_12_input => x"0000000C",
+      channel_13_input => x"0000000D", channel_14_input => x"0000000E", channel_15_input => x"0000000F",
+      mux_out          => input_peripheral_0
+    );
+
+  peripheral_mux : mux_256c_32b
+    port map (
+      sel => peripheral_address(15 downto 8),
+      channel_0_input  => input_peripheral_0,
+      channel_1_input  => input_peripheral_1,
+      channel_2_input  => input_peripheral_2,
+      channel_3_input  => x"00000003", channel_4_input  => x"00000004", channel_5_input  => x"00000005",
+      channel_6_input  => x"00000006", channel_7_input  => x"00000007", channel_8_input  => x"00000008",
+      channel_9_input  => x"00000009", channel_10_input => x"0000000A", channel_11_input => x"0000000B",
+      channel_12_input => x"0000000C", channel_13_input => x"0000000D",
+      channel_14_input => input_peripheral_14,
+      channel_15_input => input_peripheral_15,
+      mux_out          => microblaze_data_in
     );
 
 end Behavioral;
