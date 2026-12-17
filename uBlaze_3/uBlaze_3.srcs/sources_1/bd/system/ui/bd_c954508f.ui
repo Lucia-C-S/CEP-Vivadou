@@ -1,0 +1,74 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"2.40707",
+   "Default View_TopLeft":"-226,464",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port dip_switches_16bits -pg 1 -lvl 6 -x 1930 -y 440 -defaultsOSRD
+preplace port led_16bits -pg 1 -lvl 6 -x 1930 -y 740 -defaultsOSRD
+preplace port usb_uart -pg 1 -lvl 6 -x 1930 -y 870 -defaultsOSRD
+preplace port ddr2_sdram -pg 1 -lvl 6 -x 1930 -y 100 -defaultsOSRD
+preplace port port-id_sys_clock -pg 1 -lvl 0 -x 0 -y 540 -defaultsOSRD
+preplace port port-id_reset -pg 1 -lvl 0 -x 0 -y 450 -defaultsOSRD
+preplace port port-id_sys_clk_i -pg 1 -lvl 0 -x 0 -y 20 -defaultsOSRD
+preplace port port-id_peripheral_read_enable -pg 1 -lvl 6 -x 1930 -y 600 -defaultsOSRD
+preplace port port-id_peripheral_write_enable -pg 1 -lvl 6 -x 1930 -y 620 -defaultsOSRD
+preplace portBus microblaze_data_out -pg 1 -lvl 6 -x 1930 -y 560 -defaultsOSRD
+preplace portBus peripheral_address -pg 1 -lvl 6 -x 1930 -y 580 -defaultsOSRD
+preplace portBus microblaze_data_in -pg 1 -lvl 0 -x 0 -y 580 -defaultsOSRD
+preplace inst microblaze_0 -pg 1 -lvl 3 -x 860 -y 340 -defaultsOSRD
+preplace inst microblaze_0_local_memory -pg 1 -lvl 4 -x 1320 -y 330 -defaultsOSRD
+preplace inst mdm_1 -pg 1 -lvl 2 -x 400 -y 240 -defaultsOSRD
+preplace inst clk_wiz_1 -pg 1 -lvl 1 -x 110 -y 530 -defaultsOSRD
+preplace inst rst_clk_wiz_1_100M -pg 1 -lvl 2 -x 400 -y 410 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 5 -x 1710 -y 440 -defaultsOSRD
+preplace inst axi_gpio_1 -pg 1 -lvl 5 -x 1710 -y 740 -defaultsOSRD
+preplace inst microblaze_0_axi_periph -pg 1 -lvl 4 -x 1320 -y 730 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 5 -x 1710 -y 880 -defaultsOSRD
+preplace inst mig_7series_0 -pg 1 -lvl 5 -x 1710 -y 150 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 4 -x 1320 -y 120 -defaultsOSRD
+preplace inst rst_mig_7series_0_81M -pg 1 -lvl 3 -x 860 -y 110 -defaultsOSRD
+preplace inst periph_sel_ip_0 -pg 1 -lvl 5 -x 1710 -y 590 -defaultsOSRD
+preplace netloc clk_wiz_1_clk_out2 1 1 4 200J 150 600J 230 NJ 230 1510
+preplace netloc clk_wiz_1_locked 1 1 1 230 450n
+preplace netloc mdm_1_debug_sys_rst 1 1 2 230 160 570
+preplace netloc microblaze_0_Clk 1 1 4 210 310 620 240 1150 440 1510
+preplace netloc mig_7series_0_mmcm_locked 1 2 4 620 210 1100J 20 NJ 20 1910
+preplace netloc mig_7series_0_ui_clk 1 2 4 610 220 1160 240 1520J 260 1900
+preplace netloc mig_7series_0_ui_clk_sync_rst 1 2 4 620 10 NJ 10 NJ 10 1900
+preplace netloc reset_1 1 0 5 20 390 220 170 580J 450 NJ 450 1480
+preplace netloc rst_clk_wiz_1_100M_bus_struct_reset 1 2 2 570J 440 1130
+preplace netloc rst_clk_wiz_1_100M_mb_reset 1 2 1 N 370
+preplace netloc rst_clk_wiz_1_100M_peripheral_aresetn 1 2 3 570J 460 1140 460 1490
+preplace netloc rst_mig_7series_0_81M_peripheral_aresetn 1 3 2 1170 220 1520
+preplace netloc sys_clock_1 1 0 1 NJ 540
+preplace netloc periph_sel_ip_0_microblaze_data_out 1 5 1 N 560
+preplace netloc periph_sel_ip_0_peripheral_address 1 5 1 N 580
+preplace netloc periph_sel_ip_0_peripheral_read_enable 1 5 1 N 600
+preplace netloc periph_sel_ip_0_peripheral_write_enable 1 5 1 N 620
+preplace netloc microblaze_data_in_0_1 1 0 5 20J 610 NJ 610 620J 550 NJ 550 1500J
+preplace netloc axi_gpio_0_GPIO 1 5 1 NJ 440
+preplace netloc axi_gpio_1_GPIO 1 5 1 NJ 740
+preplace netloc axi_smc_M00_AXI 1 4 1 N 120
+preplace netloc axi_uartlite_0_UART 1 5 1 NJ 870
+preplace netloc microblaze_0_M_AXI_DC 1 3 1 1110 80n
+preplace netloc microblaze_0_M_AXI_DP 1 3 1 1120 340n
+preplace netloc microblaze_0_M_AXI_IC 1 3 1 1140 100n
+preplace netloc microblaze_0_axi_periph_M00_AXI 1 4 1 1520 420n
+preplace netloc microblaze_0_axi_periph_M01_AXI 1 4 1 N 720
+preplace netloc microblaze_0_axi_periph_M02_AXI 1 4 1 1470 740n
+preplace netloc microblaze_0_debug 1 2 1 590 230n
+preplace netloc microblaze_0_dlmb_1 1 3 1 N 300
+preplace netloc microblaze_0_ilmb_1 1 3 1 N 320
+preplace netloc mig_7series_0_DDR2 1 5 1 NJ 100
+preplace netloc microblaze_0_axi_periph_M03_AXI 1 4 1 1480 560n
+levelinfo -pg 1 0 110 400 860 1320 1710 1930
+pagesize -pg 1 -db -bbox -sgen -230 0 2160 960
+"
+}
+{
+   "da_axi4_cnt":"5",
+   "da_board_cnt":"7",
+   "da_mb_cnt":"1"
+}

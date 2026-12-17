@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1797239327" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/system_wrapper.dcp">
+  <File Type="PA-TCL" Name="top_system_wrapper.tcl"/>
+  <File Type="RDS-PROPCONSTRS" Name="top_system_wrapper_drc_synth.rpt"/>
+  <File Type="REPORTS-TCL" Name="top_system_wrapper_reports.tcl"/>
+  <File Type="RDS-RDS" Name="top_system_wrapper.vds"/>
+  <File Type="RDS-UTIL" Name="top_system_wrapper_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="top_system_wrapper_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="top_system_wrapper.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="top_system_wrapper_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="top_system_wrapper_timing_summary_synth.pb"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/bd/system/system.bd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../xuc/uBlaze_1/uBlaze_1.srcs/sources_1/bd/system/system.bd"/>
+        <Attr Name="ImportTime" Val="1795378723"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL_Files/CE_generator_1kHz.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/imports/phase_3/VHDL_Files/CE_generator_1kHz.vhd"/>
+        <Attr Name="ImportTime" Val="1789548744"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL_Files/CE_generator_25MHz.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/imports/phase_3/VHDL_Files/CE_generator_25MHz.vhd"/>
+        <Attr Name="ImportTime" Val="1789548744"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/aa/D_flip_flo.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../Downloads/aa/D_flip_flo.vhd"/>
+        <Attr Name="ImportTime" Val="1795379866"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/PS2_basic_fsm.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/PS2_basic_fsm.vhd"/>
+        <Attr Name="ImportTime" Val="1793003113"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/kblck_fe_detector.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/kblck_fe_detector.vhd"/>
+        <Attr Name="ImportTime" Val="1793003113"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/sr_11_arriving_bits.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/sr_11_arriving_bits.vhd"/>
+        <Attr Name="ImportTime" Val="1793003113"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/c_4_arrived_bits.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/c_4_arrived_bits.vhd"/>
+        <Attr Name="ImportTime" Val="1793003113"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/parity_check.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/parity_check.vhd"/>
+        <Attr Name="ImportTime" Val="1793003113"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/pr_8_data_received.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/pr_8_data_received.vhd"/>
+        <Attr Name="ImportTime" Val="1793003113"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/PS2_operating_unit.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/PS2_operating_unit.vhd"/>
+        <Attr Name="ImportTime" Val="1793003113"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/PS2_basic_interface.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/PS2_basic_interface.vhd"/>
+        <Attr Name="ImportTime" Val="1793003113"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/RGB_generator_Nexys_4_DDR.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/imports/phase_3/new/RGB_generator_Nexys_4_DDR.vhd"/>
+        <Attr Name="ImportTime" Val="1789947224"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/VGA_interface.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/new/VGA_interface.vhd"/>
+        <Attr Name="ImportTime" Val="1791107257"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/blank_generator.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/imports/phase_3/new/blank_generator.vhd"/>
+        <Attr Name="ImportTime" Val="1789941725"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/colour_multiplexer.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/new/colour_multiplexer.vhd"/>
+        <Attr Name="ImportTime" Val="1791184495"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/aa/decoder_8_bit.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../Downloads/aa/decoder_8_bit.vhd"/>
+        <Attr Name="ImportTime" Val="1795379875"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/aa/dynamic_7_segment_display_controller_reg.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../Downloads/aa/dynamic_7_segment_display_controller_reg.vhd"/>
+        <Attr Name="ImportTime" Val="1795379887"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/edge_detector.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/imports/phase_3/new/edge_detector.vhd"/>
+        <Attr Name="ImportTime" Val="1789941667"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/horizontal_ctr.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/new/horizontal_ctr.vhd"/>
+        <Attr Name="ImportTime" Val="1791102721"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/hsync_generator.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/imports/phase_3/new/hsync_generator.vhd"/>
+        <Attr Name="ImportTime" Val="1789978425"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/aa/mux_256c_32b.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../Downloads/aa/mux_256c_32b.vhd"/>
+        <Attr Name="ImportTime" Val="1795379881"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/object_1.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/new/object_1.vhd"/>
+        <Attr Name="ImportTime" Val="1791102721"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/object_2.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/new/object_2.vhd"/>
+        <Attr Name="ImportTime" Val="1796763128"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/object_generator.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/new/object_generator.vhd"/>
+        <Attr Name="ImportTime" Val="1791104131"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/peripheral_vga_interface_3_objects.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../xuc/uBlaze_3/uBlaze_3.srcs/sources_1/new/peripheral_vga_interface_3_objects.vhd"/>
+        <Attr Name="ImportTime" Val="1796763079"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/register_10_bits.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../xuc/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd"/>
+        <Attr Name="ImportTime" Val="1796763046"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/aa/register_5_bits.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../Downloads/aa/register_5_bits.vhd"/>
+        <Attr Name="ImportTime" Val="1795379871"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PGENDIR/sources_1/bd/system/hdl/system_wrapper.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../xuc/uBlaze_1/uBlaze_1.gen/sources_1/bd/system/hdl/system_wrapper.vhd"/>
+        <Attr Name="ImportTime" Val="1794164250"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/vertical_ctr.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/new/vertical_ctr.vhd"/>
+        <Attr Name="ImportTime" Val="1791102721"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/vsync_generator.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/imports/phase_3/new/vsync_generator.vhd"/>
+        <Attr Name="ImportTime" Val="1789940795"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/top_system_wrapper.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../xuc/uBlaze_2/uBlaze_2.srcs/sources_1/new/top_system_wrapper.vhd"/>
+        <Attr Name="ImportTime" Val="1795380658"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/CE_generator_1kHz.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/CE_generator_1kHz.vhd"/>
+        <Attr Name="ImportTime" Val="1793273749"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/aa/CE_generator_1kHz.vhd">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../Downloads/aa/CE_generator_1kHz.vhd"/>
+        <Attr Name="ImportTime" Val="1795379862"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/dynamic_7_segment_display_controller_reg.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/dynamic_7_segment_display_controller_reg.vhd"/>
+        <Attr Name="ImportTime" Val="1793273724"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/register_bank_8bit.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/register_bank_8bit.vhd"/>
+        <Attr Name="ImportTime" Val="1793297020"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/PS2_FSM_advanced_interface.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/PS2_FSM_advanced_interface.vhd"/>
+        <Attr Name="ImportTime" Val="1793003113"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/top_PS2_nexys4_ddr.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/top_PS2_nexys4_ddr.vhd"/>
+        <Attr Name="ImportTime" Val="1793003113"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/top_display_PS2_ascii_interface.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/top_display_PS2_ascii_interface.vhd"/>
+        <Attr Name="ImportTime" Val="1793525354"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/comparator_8_bits.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/comparator_8_bits.vhd"/>
+        <Attr Name="ImportTime" Val="1793003113"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/top_display_PS2_advanced_interface.vhd">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/top_display_PS2_advanced_interface.vhd"/>
+        <Attr Name="ImportTime" Val="1793297373"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/ps2_set2_to_ascii.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/ps2_set2_to_ascii.vhd"/>
+        <Attr Name="ImportTime" Val="1793525465"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/PS2_advanced_interface.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/PS2_advanced_interface.vhd"/>
+        <Attr Name="ImportTime" Val="1793003113"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/register_8_bits.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/register_8_bits.vhd"/>
+        <Attr Name="ImportTime" Val="1793003113"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/dec_bin_to_7_seg.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Laboratories/Lab_Lesson2/keyboard_phase_3_extra/keyboard_phase_3.srcs/sources_1/new/dec_bin_to_7_seg.vhd"/>
+        <Attr Name="ImportTime" Val="1793273709"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/object_2_movement.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/new/object_2_movement.vhd"/>
+        <Attr Name="ImportTime" Val="1791186720"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/top_VGA_interface_objects.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/new/top_VGA_interface_objects.vhd"/>
+        <Attr Name="ImportTime" Val="1791187184"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/object_3.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/new/object_3.vhd"/>
+        <Attr Name="ImportTime" Val="1791102721"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/tb_vga.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/new/tb_vga.vhd"/>
+        <Attr Name="ImportTime" Val="1791143635"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL_Files/edge_detector_initialized_high.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/imports/phase_3/VHDL_Files/edge_detector_initialized_high.vhd"/>
+        <Attr Name="ImportTime" Val="1789548744"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL_Files/D_flip_flop.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/imports/phase_3/VHDL_Files/D_flip_flop.vhd"/>
+        <Attr Name="ImportTime" Val="1789548744"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL_Files/CE_generator_50Hz.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../Universidad/CEP/Classwork/phase_3/phase_3.srcs/sources_1/imports/phase_3/VHDL_Files/CE_generator_50Hz.vhd"/>
+        <Attr Name="ImportTime" Val="1789548744"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/archive_project_summary.txt"/>
+    <File Path="$PSRCDIR/sources_1/bd/system/ip/system_mig_7series_0_0/board.prj">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="ScopedToCell" Val="system_mig_7series_0_0"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="top_system_wrapper"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/aa/Pmods_SWT_BTN.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../Downloads/aa/Pmods_SWT_BTN.xdc"/>
+        <Attr Name="ImportTime" Val="1795380941"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/constrs_1/imports/aa/buttons_Nexys_4_DDR.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../Downloads/aa/buttons_Nexys_4_DDR.xdc"/>
+        <Attr Name="ImportTime" Val="1795380937"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/constrs_1/imports/aa/seven_segment_display_Nexys_4_DDR.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../Downloads/aa/seven_segment_display_Nexys_4_DDR.xdc"/>
+        <Attr Name="ImportTime" Val="1795380941"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/constrs_1/new/voltage.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../xuc/uBlaze_3/uBlaze_3.srcs/constrs_1/new/voltage.xdc"/>
+        <Attr Name="ImportTime" Val="1795992927"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/constrs_1/new/ps2.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../xuc/uBlaze_3/uBlaze_3.srcs/constrs_1/new/ps2.xdc"/>
+        <Attr Name="ImportTime" Val="1795992965"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/constrs_1/new/vga.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../xuc/uBlaze_3/uBlaze_3.srcs/constrs_1/new/vga.xdc"/>
+        <Attr Name="ImportTime" Val="1795993849"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/system_wrapper.dcp">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../../../xuc/uBlaze_2/uBlaze_2.srcs/utils_1/imports/synth_1/system_wrapper.dcp"/>
+        <Attr Name="ImportTime" Val="1795381016"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2023"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="system_dlmb_v10_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_axi_gpio_1_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_dlmb_bram_if_cntlr_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_ilmb_v10_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_microblaze_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_ilmb_bram_if_cntlr_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_rst_clk_wiz_1_100M_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_lmb_bram_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_mdm_1_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_clk_wiz_1_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_xbar_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_mig_7series_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_axi_gpio_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_axi_uartlite_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_axi_smc_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_rst_mig_7series_0_81M_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="system_periph_sel_ip_0_0"/>
+</GenRun>

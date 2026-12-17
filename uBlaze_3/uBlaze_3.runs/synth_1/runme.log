@@ -1,0 +1,743 @@
+
+*** Running vivado
+    with args -log top_system_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_system_wrapper.tcl
+
+
+ECHO est  desactivado.
+ECHO est  desactivado.
+
+****** Vivado v2023.2 (64-bit)
+  **** SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+Sourcing tcl script 'C:/Users/lucia/AppData/Roaming/Xilinx/Vivado/Vivado_init.tcl'
+source top_system_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 522.723 ; gain = 219.250
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/xup/uBlaze_3/uBlaze_3.ipdefs/periph_sel_ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Programas/Vivadou/Vivado/2023.2/data/ip'.
+INFO: [Project 1-4468] Skipped adding '..\..\..\sim_1\imports\build\exercise_1.elf' file in synth run script
+Command: read_checkpoint -auto_incremental -incremental C:/xup/uBlaze_3/uBlaze_3.srcs/utils_1/imports/synth_1/system_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/xup/uBlaze_3/uBlaze_3.srcs/utils_1/imports/synth_1/system_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top top_system_wrapper -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 22840
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1453.652 ; gain = 441.406
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'top_system_wrapper' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:69]
+INFO: [Synth 8-3491] module 'system_wrapper' declared at 'C:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/hdl/system_wrapper.vhd:15' bound to instance 'system_wrapper_inst' of component 'system_wrapper' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:332]
+INFO: [Synth 8-638] synthesizing module 'system_wrapper' [C:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/hdl/system_wrapper.vhd:46]
+INFO: [Synth 8-3491] module 'system' declared at 'c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:1837' bound to instance 'system_i' of component 'system' [C:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/hdl/system_wrapper.vhd:78]
+INFO: [Synth 8-638] synthesizing module 'system' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:1872]
+INFO: [Synth 8-3491] module 'system_axi_gpio_0_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_axi_gpio_0_0_stub.vhdl:6' bound to instance 'axi_gpio_0' of component 'system_axi_gpio_0_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:2627]
+INFO: [Synth 8-638] synthesizing module 'system_axi_gpio_0_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_axi_gpio_0_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'system_axi_gpio_1_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_axi_gpio_1_0_stub.vhdl:6' bound to instance 'axi_gpio_1' of component 'system_axi_gpio_1_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:2650]
+INFO: [Synth 8-638] synthesizing module 'system_axi_gpio_1_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_axi_gpio_1_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'system_axi_smc_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_axi_smc_0_stub.vhdl:6' bound to instance 'axi_smc' of component 'system_axi_smc_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:2673]
+INFO: [Synth 8-638] synthesizing module 'system_axi_smc_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_axi_smc_0_stub.vhdl:96]
+INFO: [Synth 8-3491] module 'system_axi_uartlite_0_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_axi_uartlite_0_0_stub.vhdl:6' bound to instance 'axi_uartlite_0' of component 'system_axi_uartlite_0_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:2760]
+INFO: [Synth 8-638] synthesizing module 'system_axi_uartlite_0_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_axi_uartlite_0_0_stub.vhdl:34]
+INFO: [Synth 8-3491] module 'system_clk_wiz_1_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_clk_wiz_1_0_stub.vhdl:6' bound to instance 'clk_wiz_1' of component 'system_clk_wiz_1_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:2785]
+INFO: [Synth 8-638] synthesizing module 'system_clk_wiz_1_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_clk_wiz_1_0_stub.vhdl:17]
+INFO: [Synth 8-3491] module 'system_mdm_1_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_mdm_1_0_stub.vhdl:6' bound to instance 'mdm_1' of component 'system_mdm_1_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:2793]
+INFO: [Synth 8-638] synthesizing module 'system_mdm_1_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_mdm_1_0_stub.vhdl:22]
+INFO: [Synth 8-3491] module 'system_microblaze_0_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_microblaze_0_0_stub.vhdl:6' bound to instance 'microblaze_0' of component 'system_microblaze_0_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:2806]
+INFO: [Synth 8-638] synthesizing module 'system_microblaze_0_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_microblaze_0_0_stub.vhdl:138]
+INFO: [Synth 8-638] synthesizing module 'system_microblaze_0_axi_periph_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:1204]
+INFO: [Synth 8-638] synthesizing module 'm00_couplers_imp_1RZ0IW6' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:58]
+INFO: [Synth 8-256] done synthesizing module 'm00_couplers_imp_1RZ0IW6' (0#1) [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:58]
+INFO: [Synth 8-638] synthesizing module 'm01_couplers_imp_K87I2F' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:159]
+INFO: [Synth 8-256] done synthesizing module 'm01_couplers_imp_K87I2F' (0#1) [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:159]
+INFO: [Synth 8-638] synthesizing module 'm02_couplers_imp_QYRHL1' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:260]
+INFO: [Synth 8-256] done synthesizing module 'm02_couplers_imp_QYRHL1' (0#1) [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:260]
+INFO: [Synth 8-638] synthesizing module 'm03_couplers_imp_1LIFQL0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:365]
+INFO: [Synth 8-256] done synthesizing module 'm03_couplers_imp_1LIFQL0' (0#1) [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:365]
+INFO: [Synth 8-638] synthesizing module 's00_couplers_imp_1LZPV07' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:1034]
+INFO: [Synth 8-256] done synthesizing module 's00_couplers_imp_1LZPV07' (0#1) [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:1034]
+INFO: [Synth 8-3491] module 'system_xbar_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_xbar_0_stub.vhdl:6' bound to instance 'xbar' of component 'system_xbar_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:1736]
+INFO: [Synth 8-638] synthesizing module 'system_xbar_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_xbar_0_stub.vhdl:52]
+INFO: [Synth 8-256] done synthesizing module 'system_microblaze_0_axi_periph_0' (0#1) [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:1204]
+INFO: [Synth 8-638] synthesizing module 'microblaze_0_local_memory_imp_OGE0N8' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:455]
+INFO: [Synth 8-3491] module 'system_dlmb_bram_if_cntlr_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_dlmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'dlmb_bram_if_cntlr' of component 'system_dlmb_bram_if_cntlr_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:669]
+INFO: [Synth 8-638] synthesizing module 'system_dlmb_bram_if_cntlr_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_dlmb_bram_if_cntlr_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'system_dlmb_v10_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_dlmb_v10_0_stub.vhdl:6' bound to instance 'dlmb_v10' of component 'system_dlmb_v10_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:723]
+INFO: [Synth 8-638] synthesizing module 'system_dlmb_v10_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_dlmb_v10_0_stub.vhdl:37]
+INFO: [Synth 8-3491] module 'system_ilmb_bram_if_cntlr_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_ilmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'ilmb_bram_if_cntlr' of component 'system_ilmb_bram_if_cntlr_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:751]
+INFO: [Synth 8-638] synthesizing module 'system_ilmb_bram_if_cntlr_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_ilmb_bram_if_cntlr_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'system_ilmb_v10_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_ilmb_v10_0_stub.vhdl:6' bound to instance 'ilmb_v10' of component 'system_ilmb_v10_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:805]
+INFO: [Synth 8-638] synthesizing module 'system_ilmb_v10_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_ilmb_v10_0_stub.vhdl:37]
+INFO: [Synth 8-3491] module 'system_lmb_bram_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_lmb_bram_0_stub.vhdl:6' bound to instance 'lmb_bram' of component 'system_lmb_bram_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:833]
+INFO: [Synth 8-638] synthesizing module 'system_lmb_bram_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_lmb_bram_0_stub.vhdl:28]
+INFO: [Synth 8-256] done synthesizing module 'microblaze_0_local_memory_imp_OGE0N8' (0#1) [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:455]
+WARNING: [Synth 8-5640] Port 'ui_addn_clk_1' is missing in component declaration [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:2114]
+WARNING: [Synth 8-5640] Port 'ui_addn_clk_2' is missing in component declaration [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:2114]
+WARNING: [Synth 8-5640] Port 'ui_addn_clk_3' is missing in component declaration [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:2114]
+WARNING: [Synth 8-5640] Port 'ui_addn_clk_4' is missing in component declaration [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:2114]
+WARNING: [Synth 8-5640] Port 'app_sr_active' is missing in component declaration [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:2114]
+WARNING: [Synth 8-5640] Port 'app_ref_ack' is missing in component declaration [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:2114]
+WARNING: [Synth 8-5640] Port 'app_zq_ack' is missing in component declaration [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:2114]
+INFO: [Synth 8-3491] module 'system_mig_7series_0_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_mig_7series_0_0_stub.vhdl:6' bound to instance 'mig_7series_0' of component 'system_mig_7series_0_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:3063]
+INFO: [Synth 8-638] synthesizing module 'system_mig_7series_0_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_mig_7series_0_0_stub.vhdl:78]
+INFO: [Synth 8-3491] module 'system_periph_sel_ip_0_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_periph_sel_ip_0_0_stub.vhdl:6' bound to instance 'periph_sel_ip_0' of component 'system_periph_sel_ip_0_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:3125]
+INFO: [Synth 8-638] synthesizing module 'system_periph_sel_ip_0_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_periph_sel_ip_0_0_stub.vhdl:38]
+INFO: [Synth 8-3491] module 'system_rst_clk_wiz_1_100M_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_rst_clk_wiz_1_100M_0_stub.vhdl:6' bound to instance 'rst_clk_wiz_1_100M' of component 'system_rst_clk_wiz_1_100M_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:3154]
+INFO: [Synth 8-638] synthesizing module 'system_rst_clk_wiz_1_100M_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_rst_clk_wiz_1_100M_0_stub.vhdl:22]
+INFO: [Synth 8-3491] module 'system_rst_mig_7series_0_81M_0' declared at 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_rst_mig_7series_0_81M_0_stub.vhdl:6' bound to instance 'rst_mig_7series_0_81M' of component 'system_rst_mig_7series_0_81M_0' [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:3167]
+INFO: [Synth 8-638] synthesizing module 'system_rst_mig_7series_0_81M_0' [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/.Xil/Vivado-13532-LU/realtime/system_rst_mig_7series_0_81M_0_stub.vhdl:22]
+INFO: [Synth 8-256] done synthesizing module 'system' (0#1) [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/synth/system.vhd:1872]
+INFO: [Synth 8-256] done synthesizing module 'system_wrapper' (0#1) [C:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/hdl/system_wrapper.vhd:46]
+INFO: [Synth 8-3491] module 'decoder_8_bit' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/decoder_8_bit.vhd:25' bound to instance 'peripheral_decoder' of component 'decoder_8_bit' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:363]
+INFO: [Synth 8-638] synthesizing module 'decoder_8_bit' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/decoder_8_bit.vhd:46]
+INFO: [Synth 8-256] done synthesizing module 'decoder_8_bit' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/decoder_8_bit.vhd:46]
+INFO: [Synth 8-3491] module 'decoder_8_bit' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/decoder_8_bit.vhd:25' bound to instance 'register_decoder' of component 'decoder_8_bit' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:374]
+INFO: [Synth 8-3491] module 'CE_generator_1kHz' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/VHDL_Files/CE_generator_1kHz.vhd:11' bound to instance 'Inst_CE_generator_1kHz' of component 'CE_generator_1kHz' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:391]
+INFO: [Synth 8-638] synthesizing module 'CE_generator_1kHz' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/VHDL_Files/CE_generator_1kHz.vhd:18]
+INFO: [Synth 8-256] done synthesizing module 'CE_generator_1kHz' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/VHDL_Files/CE_generator_1kHz.vhd:18]
+INFO: [Synth 8-3491] module 'register_5_bits' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/register_5_bits.vhd:7' bound to instance 'register_5_bits_inst' of component 'register_5_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:398]
+INFO: [Synth 8-638] synthesizing module 'register_5_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/register_5_bits.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'register_5_bits' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/register_5_bits.vhd:16]
+	Parameter initial_state bound to: 1'b0 
+INFO: [Synth 8-3491] module 'D_flip_flop' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/D_flip_flo.vhd:20' bound to instance 'Inst_D_flip_flop_gvo' of component 'D_flip_flop' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:408]
+INFO: [Synth 8-638] synthesizing module 'D_flip_flop' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/D_flip_flo.vhd:32]
+	Parameter initial_state bound to: 1'b0 
+INFO: [Synth 8-256] done synthesizing module 'D_flip_flop' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/D_flip_flo.vhd:32]
+INFO: [Synth 8-3491] module 'dynamic_7_segment_display_controller_reg' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/dynamic_7_segment_display_controller_reg.vhd:14' bound to instance 'dynamic_7_segment_display_controller_reg_inst' of component 'dynamic_7_segment_display_controller_reg' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:415]
+INFO: [Synth 8-638] synthesizing module 'dynamic_7_segment_display_controller_reg' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/dynamic_7_segment_display_controller_reg.vhd:62]
+INFO: [Synth 8-256] done synthesizing module 'dynamic_7_segment_display_controller_reg' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/dynamic_7_segment_display_controller_reg.vhd:62]
+INFO: [Synth 8-3491] module 'PS2_basic_interface' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/PS2_basic_interface.vhd:4' bound to instance 'ps2_keyboard_basic_interface_inst' of component 'PS2_basic_interface' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:431]
+INFO: [Synth 8-638] synthesizing module 'PS2_basic_interface' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/PS2_basic_interface.vhd:16]
+INFO: [Synth 8-638] synthesizing module 'PS2_operating_unit' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/PS2_operating_unit.vhd:31]
+INFO: [Synth 8-638] synthesizing module 'kblck_fe_detector' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/kblck_fe_detector.vhd:13]
+INFO: [Synth 8-256] done synthesizing module 'kblck_fe_detector' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/kblck_fe_detector.vhd:13]
+INFO: [Synth 8-638] synthesizing module 'sr_11_arriving_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/sr_11_arriving_bits.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'sr_11_arriving_bits' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/sr_11_arriving_bits.vhd:14]
+INFO: [Synth 8-638] synthesizing module 'c_4_arrived_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/c_4_arrived_bits.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'c_4_arrived_bits' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/c_4_arrived_bits.vhd:17]
+INFO: [Synth 8-638] synthesizing module 'parity_check' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/parity_check.vhd:11]
+INFO: [Synth 8-256] done synthesizing module 'parity_check' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/parity_check.vhd:11]
+INFO: [Synth 8-638] synthesizing module 'pr_8_data_received' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/pr_8_data_received.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'pr_8_data_received' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/pr_8_data_received.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'PS2_operating_unit' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/PS2_operating_unit.vhd:31]
+INFO: [Synth 8-638] synthesizing module 'PS2_basic_fsm' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/PS2_basic_fsm.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'PS2_basic_fsm' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/PS2_basic_fsm.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'PS2_basic_interface' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/PS2_basic_interface.vhd:16]
+	Parameter initial_state bound to: 1'b0 
+INFO: [Synth 8-3491] module 'D_flip_flop' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/D_flip_flo.vhd:20' bound to instance 'Inst_D_flip_flop_PS2_end_data' of component 'D_flip_flop' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:437]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd:4' bound to instance 'reg_obj1_hpos_aux' of component 'register_10_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:446]
+INFO: [Synth 8-638] synthesizing module 'register_10_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'register_10_bits' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd:14]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd:4' bound to instance 'reg_obj1_vpos_aux' of component 'register_10_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:447]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd:4' bound to instance 'reg_obj2_hpos_aux' of component 'register_10_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:448]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd:4' bound to instance 'reg_obj2_vpos_aux' of component 'register_10_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:449]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd:4' bound to instance 'reg_obj3_hpos_aux' of component 'register_10_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:450]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd:4' bound to instance 'reg_obj3_vpos_aux' of component 'register_10_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:451]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd:4' bound to instance 'reg_obj1_hpos' of component 'register_10_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:454]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd:4' bound to instance 'reg_obj1_vpos' of component 'register_10_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:455]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd:4' bound to instance 'reg_obj2_hpos' of component 'register_10_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:456]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd:4' bound to instance 'reg_obj2_vpos' of component 'register_10_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:457]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd:4' bound to instance 'reg_obj3_hpos' of component 'register_10_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:458]
+INFO: [Synth 8-3491] module 'register_10_bits' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/register_10_bits.vhd:4' bound to instance 'reg_obj3_vpos' of component 'register_10_bits' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:459]
+	Parameter initial_state bound to: 1'b0 
+INFO: [Synth 8-3491] module 'D_flip_flop' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/D_flip_flo.vhd:20' bound to instance 'Inst_D_flip_flop_VGA_re_vsync' of component 'D_flip_flop' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:462]
+INFO: [Synth 8-3491] module 'peripheral_vga_interface_3_objects' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/peripheral_vga_interface_3_objects.vhd:4' bound to instance 'peripheral_vga_interface_3_objects_inst' of component 'peripheral_vga_interface_3_objects' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:470]
+INFO: [Synth 8-638] synthesizing module 'peripheral_vga_interface_3_objects' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/peripheral_vga_interface_3_objects.vhd:24]
+INFO: [Synth 8-3491] module 'CE_generator_25MHz' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/VHDL_Files/CE_generator_25MHz.vhd:11' bound to instance 'CE_25MHz_inst' of component 'CE_generator_25MHz' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/peripheral_vga_interface_3_objects.vhd:92]
+INFO: [Synth 8-638] synthesizing module 'CE_generator_25MHz' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/VHDL_Files/CE_generator_25MHz.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'CE_generator_25MHz' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/VHDL_Files/CE_generator_25MHz.vhd:17]
+INFO: [Synth 8-3491] module 'vga_interface' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/VGA_interface.vhd:5' bound to instance 'VGA_inst' of component 'vga_interface' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/peripheral_vga_interface_3_objects.vhd:99]
+INFO: [Synth 8-638] synthesizing module 'vga_interface' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/VGA_interface.vhd:27]
+INFO: [Synth 8-3491] module 'horizontal_ctr' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/horizontal_ctr.vhd:5' bound to instance 'HORIZONTAL_COUNTER_INST' of component 'horizontal_ctr' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/VGA_interface.vhd:137]
+INFO: [Synth 8-638] synthesizing module 'horizontal_ctr' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/horizontal_ctr.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'horizontal_ctr' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/horizontal_ctr.vhd:12]
+INFO: [Synth 8-3491] module 'hsync_generator' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/hsync_generator.vhd:5' bound to instance 'HSYNC_GENERATOR_INST' of component 'hsync_generator' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/VGA_interface.vhd:150]
+INFO: [Synth 8-638] synthesizing module 'hsync_generator' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/hsync_generator.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'hsync_generator' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/hsync_generator.vhd:15]
+INFO: [Synth 8-3491] module 'edge_detector' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/edge_detector.vhd:4' bound to instance 'EDGE_DETECTOR_INST' of component 'edge_detector' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/VGA_interface.vhd:167]
+INFO: [Synth 8-638] synthesizing module 'edge_detector' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/edge_detector.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'edge_detector' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/edge_detector.vhd:15]
+INFO: [Synth 8-3491] module 'vertical_ctr' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/vertical_ctr.vhd:5' bound to instance 'VERTICAL_COUNTER_INST' of component 'vertical_ctr' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/VGA_interface.vhd:184]
+INFO: [Synth 8-638] synthesizing module 'vertical_ctr' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/vertical_ctr.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'vertical_ctr' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/vertical_ctr.vhd:14]
+INFO: [Synth 8-3491] module 'vsync_generator' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/vsync_generator.vhd:5' bound to instance 'VSYNC_GENERATOR_INST' of component 'vsync_generator' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/VGA_interface.vhd:197]
+INFO: [Synth 8-638] synthesizing module 'vsync_generator' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/vsync_generator.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'vsync_generator' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/vsync_generator.vhd:15]
+INFO: [Synth 8-3491] module 'blank_generator' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/blank_generator.vhd:5' bound to instance 'BLANK_GENERATOR_INST' of component 'blank_generator' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/VGA_interface.vhd:211]
+INFO: [Synth 8-638] synthesizing module 'blank_generator' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/blank_generator.vhd:13]
+INFO: [Synth 8-256] done synthesizing module 'blank_generator' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/blank_generator.vhd:13]
+INFO: [Synth 8-3491] module 'RGB_generator_Nexys_4_DDR' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/RGB_generator_Nexys_4_DDR.vhd:5' bound to instance 'RGB_GENERATOR_INST' of component 'RGB_generator_Nexys_4_DDR' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/VGA_interface.vhd:223]
+INFO: [Synth 8-638] synthesizing module 'RGB_generator_Nexys_4_DDR' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/RGB_generator_Nexys_4_DDR.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'RGB_generator_Nexys_4_DDR' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/RGB_generator_Nexys_4_DDR.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'vga_interface' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/VGA_interface.vhd:27]
+INFO: [Synth 8-3491] module 'edge_detector' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/edge_detector.vhd:4' bound to instance 'vsync_edge_inst' of component 'edge_detector' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/peripheral_vga_interface_3_objects.vhd:115]
+INFO: [Synth 8-3491] module 'objects_generator' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/object_generator.vhd:4' bound to instance 'objects_gen_inst' of component 'objects_generator' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/peripheral_vga_interface_3_objects.vhd:125]
+INFO: [Synth 8-638] synthesizing module 'objects_generator' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/object_generator.vhd:17]
+INFO: [Synth 8-3491] module 'object_1' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/object_1.vhd:6' bound to instance 'object_1_inst' of component 'object_1' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/object_generator.vhd:79]
+INFO: [Synth 8-638] synthesizing module 'object_1' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/object_1.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'object_1' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/object_1.vhd:19]
+INFO: [Synth 8-3491] module 'object_2' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/object_2.vhd:5' bound to instance 'object_2_inst' of component 'object_2' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/object_generator.vhd:92]
+INFO: [Synth 8-638] synthesizing module 'object_2' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/object_2.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'object_2' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/object_2.vhd:16]
+INFO: [Synth 8-3491] module 'colour_multiplexer' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/colour_multiplexer.vhd:4' bound to instance 'mux_inst' of component 'colour_multiplexer' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/object_generator.vhd:104]
+INFO: [Synth 8-638] synthesizing module 'colour_multiplexer' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/colour_multiplexer.vhd:24]
+INFO: [Synth 8-256] done synthesizing module 'colour_multiplexer' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/colour_multiplexer.vhd:24]
+INFO: [Synth 8-256] done synthesizing module 'objects_generator' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/new/object_generator.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'peripheral_vga_interface_3_objects' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/peripheral_vga_interface_3_objects.vhd:24]
+INFO: [Synth 8-3491] module 'mux_256c_32b' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/mux_256c_32b.vhd:12' bound to instance 'registers_peripheral_0_mux' of component 'mux_256c_32b' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:490]
+INFO: [Synth 8-638] synthesizing module 'mux_256c_32b' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/mux_256c_32b.vhd:36]
+INFO: [Synth 8-256] done synthesizing module 'mux_256c_32b' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/mux_256c_32b.vhd:36]
+INFO: [Synth 8-3491] module 'mux_256c_32b' declared at 'C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/imports/aa/mux_256c_32b.vhd:12' bound to instance 'peripheral_mux' of component 'mux_256c_32b' [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:502]
+INFO: [Synth 8-256] done synthesizing module 'top_system_wrapper' (0#1) [C:/xup/uBlaze_3/uBlaze_3.srcs/sources_1/new/top_system_wrapper.vhd:69]
+WARNING: [Synth 8-7129] Port clk in module colour_multiplexer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module colour_multiplexer is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[9] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[8] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[7] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[6] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[5] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[4] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[3] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[2] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[1] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[0] in module object_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port re_vsync in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port fe_vsync in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[9] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[8] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[7] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[6] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[5] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[4] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[3] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[2] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[1] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[0] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[9] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[8] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[7] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[6] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[5] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[4] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[3] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[2] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[1] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[0] in module objects_generator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module CE_generator_25MHz is either unconnected or has no load
+WARNING: [Synth 8-7129] Port arriving_bits[10] in module pr_8_data_received is either unconnected or has no load
+WARNING: [Synth 8-7129] Port arriving_bits[9] in module pr_8_data_received is either unconnected or has no load
+WARNING: [Synth 8-7129] Port arriving_bits[0] in module pr_8_data_received is either unconnected or has no load
+WARNING: [Synth 8-7129] Port arriving_bits[10] in module parity_check is either unconnected or has no load
+WARNING: [Synth 8-7129] Port arriving_bits[0] in module parity_check is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module CE_generator_1kHz is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_1LZPV07 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_1LZPV07 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module s00_couplers_imp_1LZPV07 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module s00_couplers_imp_1LZPV07 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m03_couplers_imp_1LIFQL0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m03_couplers_imp_1LIFQL0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m03_couplers_imp_1LIFQL0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m03_couplers_imp_1LIFQL0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m02_couplers_imp_QYRHL1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m02_couplers_imp_QYRHL1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m02_couplers_imp_QYRHL1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m02_couplers_imp_QYRHL1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m01_couplers_imp_K87I2F is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m01_couplers_imp_K87I2F is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m01_couplers_imp_K87I2F is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m01_couplers_imp_K87I2F is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m00_couplers_imp_1RZ0IW6 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m00_couplers_imp_1RZ0IW6 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m00_couplers_imp_1RZ0IW6 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m00_couplers_imp_1RZ0IW6 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ACLK in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ARESETN in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M03_ACLK in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M03_ARESETN in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module system_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sys_clk_i in module system is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1583.594 ; gain = 571.348
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1583.594 ; gain = 571.348
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1583.594 ; gain = 571.348
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.071 . Memory (MB): peak = 1583.594 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_microblaze_0_0/system_microblaze_0_0/system_microblaze_0_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/microblaze_0'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_microblaze_0_0/system_microblaze_0_0/system_microblaze_0_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/microblaze_0'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_dlmb_v10_0/system_dlmb_v10_0/system_dlmb_v10_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/microblaze_0_local_memory/dlmb_v10'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_dlmb_v10_0/system_dlmb_v10_0/system_dlmb_v10_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/microblaze_0_local_memory/dlmb_v10'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_ilmb_v10_0/system_ilmb_v10_0/system_dlmb_v10_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/microblaze_0_local_memory/ilmb_v10'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_ilmb_v10_0/system_ilmb_v10_0/system_dlmb_v10_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/microblaze_0_local_memory/ilmb_v10'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_dlmb_bram_if_cntlr_0/system_dlmb_bram_if_cntlr_0/system_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_dlmb_bram_if_cntlr_0/system_dlmb_bram_if_cntlr_0/system_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_ilmb_bram_if_cntlr_0/system_ilmb_bram_if_cntlr_0/system_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_ilmb_bram_if_cntlr_0/system_ilmb_bram_if_cntlr_0/system_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_lmb_bram_0/system_lmb_bram_0/system_lmb_bram_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/microblaze_0_local_memory/lmb_bram'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_lmb_bram_0/system_lmb_bram_0/system_lmb_bram_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/microblaze_0_local_memory/lmb_bram'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mdm_1_0/system_mdm_1_0/system_mdm_1_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/mdm_1'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mdm_1_0/system_mdm_1_0/system_mdm_1_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/mdm_1'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_clk_wiz_1_0/system_clk_wiz_1_0/system_clk_wiz_1_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/clk_wiz_1'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_clk_wiz_1_0/system_clk_wiz_1_0/system_clk_wiz_1_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/clk_wiz_1'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_rst_clk_wiz_1_100M_0/system_rst_clk_wiz_1_100M_0/system_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/rst_clk_wiz_1_100M'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_rst_clk_wiz_1_100M_0/system_rst_clk_wiz_1_100M_0/system_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/rst_clk_wiz_1_100M'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_axi_gpio_0_0/system_axi_gpio_0_0/system_axi_gpio_0_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/axi_gpio_0'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_axi_gpio_0_0/system_axi_gpio_0_0/system_axi_gpio_0_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/axi_gpio_0'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_axi_gpio_1_0/system_axi_gpio_1_0/system_axi_gpio_1_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/axi_gpio_1'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_axi_gpio_1_0/system_axi_gpio_1_0/system_axi_gpio_1_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/axi_gpio_1'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_xbar_0/system_xbar_0/system_xbar_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/microblaze_0_axi_periph/xbar'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_xbar_0/system_xbar_0/system_xbar_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/microblaze_0_axi_periph/xbar'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_axi_uartlite_0_0/system_axi_uartlite_0_0/system_axi_uartlite_0_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/axi_uartlite_0'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_axi_uartlite_0_0/system_axi_uartlite_0_0/system_axi_uartlite_0_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/axi_uartlite_0'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/mig_7series_0'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/mig_7series_0'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_axi_smc_0/system_axi_smc_0/system_axi_smc_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/axi_smc'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_axi_smc_0/system_axi_smc_0/system_axi_smc_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/axi_smc'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_rst_mig_7series_0_81M_0/system_rst_mig_7series_0_81M_0/system_rst_mig_7series_0_81M_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/rst_mig_7series_0_81M'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_rst_mig_7series_0_81M_0/system_rst_mig_7series_0_81M_0/system_rst_mig_7series_0_81M_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/rst_mig_7series_0_81M'
+Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_periph_sel_ip_0_0/system_periph_sel_ip_0_0/system_periph_sel_ip_0_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/periph_sel_ip_0'
+Finished Parsing XDC File [c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_periph_sel_ip_0_0/system_periph_sel_ip_0_0/system_periph_sel_ip_0_0_in_context.xdc] for cell 'system_wrapper_inst/system_i/periph_sel_ip_0'
+Parsing XDC File [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/imports/aa/Pmods_SWT_BTN.xdc]
+Finished Parsing XDC File [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/imports/aa/Pmods_SWT_BTN.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/imports/aa/Pmods_SWT_BTN.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_system_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_system_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/imports/aa/buttons_Nexys_4_DDR.xdc]
+Finished Parsing XDC File [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/imports/aa/buttons_Nexys_4_DDR.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/imports/aa/buttons_Nexys_4_DDR.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_system_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_system_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/imports/aa/seven_segment_display_Nexys_4_DDR.xdc]
+Finished Parsing XDC File [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/imports/aa/seven_segment_display_Nexys_4_DDR.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/imports/aa/seven_segment_display_Nexys_4_DDR.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_system_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_system_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/new/voltage.xdc]
+Finished Parsing XDC File [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/new/voltage.xdc]
+Parsing XDC File [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/new/ps2.xdc]
+Finished Parsing XDC File [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/new/ps2.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/new/ps2.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_system_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_system_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/new/vga.xdc]
+Finished Parsing XDC File [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/new/vga.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/xup/uBlaze_3/uBlaze_3.srcs/constrs_1/new/vga.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_system_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_system_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1689.785 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+El sistema no puede encontrar la ruta especificada.
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 1689.785 ; gain = 0.000
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'system_wrapper_inst/system_i/microblaze_0_local_memory/lmb_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for sys_clock. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_clk_wiz_1_0/system_clk_wiz_1_0/system_clk_wiz_1_0_in_context.xdc, line 4).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for sys_clock. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_clk_wiz_1_0/system_clk_wiz_1_0/system_clk_wiz_1_0_in_context.xdc, line 5).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_addr[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 7).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_addr[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 8).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_addr[10]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 9).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_addr[10]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 10).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_addr[11]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 11).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_addr[11]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 12).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_addr[12]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 13).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_addr[12]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 14).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_addr[1]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 15).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_addr[1]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 16).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_addr[2]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 17).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_addr[2]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 18).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_addr[3]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 19).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_addr[3]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 20).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_addr[4]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 21).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_addr[4]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 22).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_addr[5]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 23).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_addr[5]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 24).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_addr[6]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 25).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_addr[6]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 26).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_addr[7]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 27).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_addr[7]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 28).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_addr[8]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 29).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_addr[8]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 30).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_addr[9]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 31).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_addr[9]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 32).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_ba[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 33).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_ba[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 34).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_ba[1]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 35).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_ba[1]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 36).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_ba[2]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 37).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_ba[2]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 38).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_cas_n. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 39).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_cas_n. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 40).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_ck_n[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 41).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_ck_n[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 42).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_ck_p[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 43).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_ck_p[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 44).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_cke[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 45).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_cke[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 46).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_cs_n[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 47).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_cs_n[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 48).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dm[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 49).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dm[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 50).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dm[1]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 51).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dm[1]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 52).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 53).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 54).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[10]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 55).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[10]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 56).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[11]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 57).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[11]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 58).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[12]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 59).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[12]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 60).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[13]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 61).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[13]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 62).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[14]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 63).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[14]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 64).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[15]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 65).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[15]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 66).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[1]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 67).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[1]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 68).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[2]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 69).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[2]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 70).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[3]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 71).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[3]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 72).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[4]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 73).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[4]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 74).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[5]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 75).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[5]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 76).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[6]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 77).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[6]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 78).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[7]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 79).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[7]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 80).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[8]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 81).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[8]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 82).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dq[9]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 83).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dq[9]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 84).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dqs_n[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 85).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dqs_n[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 86).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dqs_n[1]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 87).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dqs_n[1]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 88).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dqs_p[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 89).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dqs_p[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 90).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_dqs_p[1]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 91).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_dqs_p[1]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 92).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_odt[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 93).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_odt[0]. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 94).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_ras_n. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 95).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_ras_n. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 96).
+Applied set_property IO_BUFFER_TYPE = NONE for ddr2_sdram_we_n. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 97).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for ddr2_sdram_we_n. (constraint file  c:/xup/uBlaze_3/uBlaze_3.gen/sources_1/bd/system/ip/system_mig_7series_0_0/system_mig_7series_0_0/system_mig_7series_0_0_in_context.xdc, line 98).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/microblaze_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/microblaze_0_local_memory/dlmb_v10. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/microblaze_0_local_memory/ilmb_v10. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/microblaze_0_local_memory/dlmb_bram_if_cntlr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/microblaze_0_local_memory/ilmb_bram_if_cntlr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/microblaze_0_local_memory/lmb_bram. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/mdm_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/clk_wiz_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/rst_clk_wiz_1_100M. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/axi_gpio_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/axi_gpio_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/microblaze_0_axi_periph/xbar. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/microblaze_0_axi_periph. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/axi_uartlite_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/mig_7series_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/axi_smc. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/rst_mig_7series_0_81M. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for system_wrapper_inst/system_i/periph_sel_ip_0. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'PS2_basic_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+              idle_state |                            00001 |                              000
+              save_state |                            00010 |                              010
+               pulse_end |                            00100 |                              011
+           reset_counter |                            01000 |                              100
+             shift_state |                            10000 |                              001
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'one-hot' in module 'PS2_basic_fsm'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   33 Bit       Adders := 2     
+	   2 Input   17 Bit       Adders := 1     
+	   2 Input   12 Bit       Adders := 2     
+	   2 Input   10 Bit       Adders := 2     
+	   3 Input   10 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   9 Input      1 Bit         XORs := 1     
++---Registers : 
+	               17 Bit    Registers := 1     
+	               11 Bit    Registers := 1     
+	               10 Bit    Registers := 14    
+	                8 Bit    Registers := 9     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 1     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 14    
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 2     
+	   4 Input   12 Bit        Muxes := 1     
+	   2 Input   12 Bit        Muxes := 1     
+	   9 Input    8 Bit        Muxes := 1     
+	   3 Input    8 Bit        Muxes := 1     
+	   5 Input    5 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 4     
+	   2 Input    3 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 4     
+	   5 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port object_1_vposition[9] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[8] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[7] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[6] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[5] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[4] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[3] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[2] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[1] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_1_vposition[0] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[9] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[8] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[7] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[6] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[5] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[4] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[3] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[2] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[1] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_hposition[0] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[9] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[8] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[7] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[6] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[5] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[4] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+WARNING: [Synth 8-7129] Port object_3_vposition[3] in module peripheral_vga_interface_3_objects is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+-------------------------------+----------+
+|      |BlackBox name                  |Instances |
++------+-------------------------------+----------+
+|1     |system_xbar_0                  |         1|
+|2     |system_axi_gpio_0_0            |         1|
+|3     |system_axi_gpio_1_0            |         1|
+|4     |system_axi_smc_0               |         1|
+|5     |system_axi_uartlite_0_0        |         1|
+|6     |system_clk_wiz_1_0             |         1|
+|7     |system_mdm_1_0                 |         1|
+|8     |system_microblaze_0_0          |         1|
+|9     |system_mig_7series_0_0         |         1|
+|10    |system_periph_sel_ip_0_0       |         1|
+|11    |system_rst_clk_wiz_1_100M_0    |         1|
+|12    |system_rst_mig_7series_0_81M_0 |         1|
+|13    |system_dlmb_bram_if_cntlr_0    |         1|
+|14    |system_dlmb_v10_0              |         1|
+|15    |system_ilmb_bram_if_cntlr_0    |         1|
+|16    |system_ilmb_v10_0              |         1|
+|17    |system_lmb_bram_0              |         1|
++------+-------------------------------+----------+
+
+Report Cell Usage: 
++------+------------------------------------+------+
+|      |Cell                                |Count |
++------+------------------------------------+------+
+|1     |system_axi_gpio_0_0_bbox            |     1|
+|2     |system_axi_gpio_1_0_bbox            |     1|
+|3     |system_axi_smc_0_bbox               |     1|
+|4     |system_axi_uartlite_0_0_bbox        |     1|
+|5     |system_clk_wiz_1_0_bbox             |     1|
+|6     |system_dlmb_bram_if_cntlr_0_bbox    |     1|
+|7     |system_dlmb_v10_0_bbox              |     1|
+|8     |system_ilmb_bram_if_cntlr_0_bbox    |     1|
+|9     |system_ilmb_v10_0_bbox              |     1|
+|10    |system_lmb_bram_0_bbox              |     1|
+|11    |system_mdm_1_0_bbox                 |     1|
+|12    |system_microblaze_0_0_bbox          |     1|
+|13    |system_mig_7series_0_0_bbox         |     1|
+|14    |system_periph_sel_ip_0_0_bbox       |     1|
+|15    |system_rst_clk_wiz_1_100M_0_bbox    |     1|
+|16    |system_rst_mig_7series_0_81M_0_bbox |     1|
+|17    |system_xbar_0_bbox                  |     1|
+|18    |CARRY4                              |    19|
+|19    |LUT1                                |     4|
+|20    |LUT2                                |    36|
+|21    |LUT3                                |    11|
+|22    |LUT4                                |    59|
+|23    |LUT5                                |    24|
+|24    |LUT6                                |    74|
+|25    |MUXF7                               |     8|
+|26    |FDCE                                |    94|
+|27    |FDPE                                |     3|
+|28    |FDRE                                |   117|
+|29    |FDSE                                |     2|
+|30    |IBUF                                |    33|
+|31    |OBUF                                |    47|
++------+------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1689.801 ; gain = 677.555
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 43 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:15 ; elapsed = 00:00:23 . Memory (MB): peak = 1689.801 ; gain = 571.348
+Synthesis Optimization Complete : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1689.801 ; gain = 677.555
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 1689.801 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 27 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-140] Inserted 1 IBUFs to IO ports without IO buffers.
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1689.801 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+El sistema no puede encontrar la ruta especificada.
+Synth Design complete | Checksum: 47a4e07d
+INFO: [Common 17-83] Releasing license: Synthesis
+185 Infos, 109 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 1689.801 ; gain = 1087.758
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1689.801 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/xup/uBlaze_3/uBlaze_3.runs/synth_1/top_system_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file top_system_wrapper_utilization_synth.rpt -pb top_system_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 14 10:09:59 2026...

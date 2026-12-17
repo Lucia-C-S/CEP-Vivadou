@@ -1,0 +1,17 @@
+// Mem file initialization records.
+//
+// SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+// Vivado v2023.2 (64-bit)
+// Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+// Created on Sunday November 22, 2026 - 09:26:53 pm, from:
+//
+//     Map file     - C:\xuc\uBlaze_2\uBlaze_2.gen\sources_1\bd\system\system.bmm
+//     Data file(s) - C:/xuc/uBlaze_2/uBlaze_2.srcs/sim_1/imports/build/exercise_1.elf
+//
+// Address space 'UUT_system_i_microblaze_0.UUT_system_i_microblaze_0_local_memory_lmb_bram_ADDR_SPACE', bit lane [31:0].
+//
+// Bus width = 32 bits, number of bus blocks = 1.
+
+@00000000
+    B0008000 B8080000 B0008000 B8081240 B0008000 B8080DE8 00000000 00000000
+    B0008000 B8080470
